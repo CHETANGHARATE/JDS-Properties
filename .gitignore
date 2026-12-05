@@ -1,0 +1,62 @@
+# Environment Files
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+vendor/
+
+# Next.js & Frontend Build Artifacts
+.next/
+frontend/.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# Laravel Storage, Cache & Testing Artifacts
+backend/storage/logs/*
+!backend/storage/logs/.gitignore
+backend/storage/framework/cache/*
+!backend/storage/framework/cache/.gitignore
+backend/storage/framework/sessions/*
+!backend/storage/framework/sessions/.gitignore
+backend/storage/framework/views/*
+!backend/storage/framework/views/.gitignore
+backend/storage/framework/testing/*
+!backend/storage/framework/testing/.gitignore
+backend/storage/app/public/*
+!backend/storage/app/public/.gitignore
+backend/storage/app/private/*
+!backend/storage/app/private/.gitignore
+backend/bootstrap/cache/*.php
+backend/public/storage
+backend/public/build
+backend/public/hot
+
+# Databases & Backups
+*.sqlite
+*.sqlite3
+*.sql
+*.sql.gz
+*.bak
+
+# Logs, Coverage & Keys
+coverage/
+*.log
+*.pem
+*.key
+.phpunit.result.cache
+.phpunit.cache/
+
+# OS & IDE Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.cursor/
+.zed/
+.nova/
+*.swp
+*.swo

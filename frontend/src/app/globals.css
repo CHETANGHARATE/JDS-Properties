@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --jds-navy-primary: #10243A;
+  --jds-navy-secondary: #1B344D;
+  --jds-gold: #C5A45B;
+  --jds-gold-hover: #B39249;
+  --jds-white: #FFFFFF;
+  --jds-bg-grey: #F4F5F7;
+  --jds-text-dark: #243447;
+  --jds-text-muted: #718096;
+  --jds-border: #E2E8F0;
+}
+
+@theme inline {
+  --color-navy-primary: var(--jds-navy-primary);
+  --color-navy-secondary: var(--jds-navy-secondary);
+  --color-luxury-gold: var(--jds-gold);
+  --color-luxury-gold-hover: var(--jds-gold-hover);
+  --color-surface-white: var(--jds-white);
+  --color-surface-grey: var(--jds-bg-grey);
+  --color-ink-dark: var(--jds-text-dark);
+  --color-ink-muted: var(--jds-text-muted);
+  --color-border-subtle: var(--jds-border);
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-serif: "Cormorant Garamond", "Noto Sans Devanagari", Georgia, serif;
+}
+
+body {
+  background-color: var(--jds-white);
+  color: var(--jds-text-dark);
+  font-family: var(--font-sans);
+}
