@@ -169,7 +169,7 @@ export default function AdminUsersPage() {
             </div>
             <button
               type="submit"
-              className="w-full h-10 rounded bg-navy-primary text-white text-xs font-semibold inline-flex items-center justify-center gap-2 cursor-pointer"
+              className="w-full h-10 rounded bg-navy-primary hover:bg-navy-hover text-white text-xs font-semibold inline-flex items-center justify-center gap-2 transition-colors cursor-pointer"
             >
               <Plus className="w-4 h-4 text-luxury-gold" />
               <span>Create Team User</span>

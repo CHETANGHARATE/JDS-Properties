@@ -169,7 +169,7 @@ export default function AdminEnquiriesPage() {
           {hasPermission("enquiries.export") && (
             <a
               href={exportUrl}
-              className="h-10 px-4 rounded-md bg-navy-primary hover:bg-navy-secondary text-white text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-2"
+              className="h-10 px-4 rounded-md bg-navy-primary hover:bg-navy-hover text-white text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-2 transition-colors"
             >
               <Download className="w-4 h-4 text-luxury-gold" />
               <span>Export CSV</span>
@@ -270,7 +270,7 @@ export default function AdminEnquiriesPage() {
                         </a>
                         <Link
                           href={`/admin/enquiries/${enq.id}`}
-                          className="inline-flex p-1.5 rounded bg-navy-primary text-white hover:bg-navy-secondary"
+                          className="inline-flex p-1.5 rounded bg-navy-primary text-white hover:bg-navy-hover transition-colors"
                           title="Manage Enquiry"
                         >
                           <Eye className="w-3.5 h-3.5 text-luxury-gold" />

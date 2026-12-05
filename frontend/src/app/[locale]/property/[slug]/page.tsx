@@ -166,7 +166,7 @@ export default async function PropertyDetailsPage({
               <span className="px-2.5 py-1 rounded text-xs font-bold bg-navy-primary text-white">
                 {property.property_code}
               </span>
-              <span className="px-2.5 py-1 rounded text-xs font-semibold bg-luxury-gold text-navy-primary uppercase">
+              <span className="px-2.5 py-1 rounded text-xs font-semibold bg-luxury-gold text-navy-secondary uppercase">
                 {property.listing_type === "rent" ? dict.property.forRent : dict.property.forSale}
               </span>
               {property.category?.name && (
@@ -187,7 +187,7 @@ export default async function PropertyDetailsPage({
           </div>
 
           <div className="lg:text-right shrink-0">
-            <div className="text-2xl sm:text-3xl font-bold text-navy-primary">
+            <div className="inline-block border-l-3 lg:border-l-0 lg:border-r-3 border-luxury-gold pl-3 lg:pl-0 lg:pr-3 text-2xl sm:text-3xl font-bold text-navy-primary">
               {property.price_formatted}
             </div>
             {property.is_price_negotiable && (

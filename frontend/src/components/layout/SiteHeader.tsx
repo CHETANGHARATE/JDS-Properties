@@ -43,17 +43,18 @@ export function SiteHeader({ locale, dict, settings }: SiteHeaderProps) {
     (!settings.office_address || settings.office_address.includes("Update full office address"))
       ? dict.brand.location
       : settings.office_address || dict.brand.location;
+  const logoSrc = settings.logo_url?.trim() || "/images/jds-logo.png";
 
   return (
-    <header className="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-border-subtle">
-      {/* Top Luxury Utility Strip */}
-      <div className="bg-navy-primary text-white text-xs">
+    <header className="sticky top-0 z-40 bg-white border-b border-border-subtle shadow-xs">
+      {/* Top Deep Navy Utility Strip */}
+      <div className="bg-navy-secondary text-white text-xs border-b border-luxury-gold/30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-between gap-4">
           <div className="flex items-center gap-4 truncate">
             <span className="text-luxury-gold font-medium tracking-wide truncate">
               {displayTagline}
             </span>
-            <span className="hidden md:inline text-white/40">|</span>
+            <span className="hidden md:inline text-white/30">|</span>
             <span className="hidden md:inline text-white/80 truncate">
               {displayAddress}
             </span>
@@ -68,7 +69,7 @@ export function SiteHeader({ locale, dict, settings }: SiteHeaderProps) {
                 <span>{phone}</span>
               </a>
             ) : (
-              <span className="hidden sm:inline-flex items-center gap-1.5 text-white/70">
+              <span className="hidden sm:inline-flex items-center gap-1.5 text-white/75">
                 <Phone className="w-3.5 h-3.5 text-luxury-gold" />
                 <span>{dict.brand.location}</span>
               </span>
@@ -85,28 +86,22 @@ export function SiteHeader({ locale, dict, settings }: SiteHeaderProps) {
         </div>
       </div>
 
-      {/* Main Navigation Bar */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 flex items-center justify-between gap-4">
+      {/* Main White Navigation Bar */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4 bg-white">
         <Link href={`/${locale}`} className="flex items-center gap-3 shrink-0 group">
-          {settings.logo_url ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
-              src={settings.logo_url}
-              alt={companyName}
-              className="h-10 w-auto object-contain"
-            />
-          ) : (
-            <div className="w-10 h-10 rounded-md bg-navy-primary flex items-center justify-center border border-luxury-gold/60 group-hover:border-luxury-gold transition-colors">
-              <span className="font-serif text-lg font-bold text-luxury-gold tracking-wider">
-                JDS
-              </span>
-            </div>
-          )}
-          <div className="leading-tight">
-            <div className="font-serif text-xl font-bold text-navy-primary tracking-tight">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={logoSrc}
+            alt={companyName}
+            width={56}
+            height={56}
+            className="h-13 w-13 sm:h-14 sm:w-14 object-contain shrink-0"
+          />
+          <div className="leading-tight hidden sm:block">
+            <div className="font-serif text-xl font-bold text-navy-primary tracking-tight group-hover:text-navy-hover transition-colors">
               {companyName}
             </div>
-            <div className="text-[11px] uppercase tracking-[0.14em] text-ink-muted hidden sm:block">
+            <div className="text-[11px] uppercase tracking-[0.14em] text-ink-muted">
               Real Estate Advisory
             </div>
           </div>
@@ -119,10 +114,10 @@ export function SiteHeader({ locale, dict, settings }: SiteHeaderProps) {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`text-sm font-medium transition-colors relative py-1 ${
+                className={`text-sm font-medium transition-colors relative py-1.5 ${
                   active
                     ? "text-navy-primary font-semibold after:content-[''] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-luxury-gold"
-                    : "text-ink-dark hover:text-navy-primary"
+                    : "text-navy-primary/85 hover:text-luxury-gold"
                 }`}
               >
                 {item.label}
@@ -134,7 +129,7 @@ export function SiteHeader({ locale, dict, settings }: SiteHeaderProps) {
         <div className="flex items-center gap-3">
           <Link
             href={`/${locale}/contact-us#enquiry-form`}
-            className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-md bg-navy-primary text-white text-sm font-semibold hover:bg-navy-secondary border border-navy-primary hover:border-luxury-gold/60 transition-all shadow-xs"
+            className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-md bg-navy-primary text-white text-sm font-semibold hover:bg-navy-hover border border-navy-primary hover:border-luxury-gold transition-colors shadow-xs"
           >
             {dict.nav.enquireNow}
           </Link>
@@ -153,7 +148,7 @@ export function SiteHeader({ locale, dict, settings }: SiteHeaderProps) {
 
       {/* Responsive Mobile Navigation Drawer */}
       {mobileOpen && (
-        <div className="lg:hidden border-t border-border-subtle bg-white px-4 py-4 space-y-1 shadow-lg">
+        <div className="lg:hidden border-t border-border-subtle bg-white px-4 py-4 space-y-1 shadow-md">
           {navItems.map((item) => {
             const active = isActive(item.href, item.exact);
             return (
@@ -163,8 +158,8 @@ export function SiteHeader({ locale, dict, settings }: SiteHeaderProps) {
                 onClick={() => setMobileOpen(false)}
                 className={`block px-3 py-2.5 rounded-md text-sm font-medium transition-colors ${
                   active
-                    ? "bg-navy-primary text-white"
-                    : "text-ink-dark hover:bg-surface-grey"
+                    ? "bg-navy-primary text-luxury-gold font-semibold border-l-2 border-luxury-gold"
+                    : "text-navy-primary hover:bg-surface-grey hover:text-luxury-gold"
                 }`}
               >
                 {item.label}
@@ -175,7 +170,7 @@ export function SiteHeader({ locale, dict, settings }: SiteHeaderProps) {
             {phone && (
               <a
                 href={`tel:${phone.replace(/\s+/g, "")}`}
-                className="flex items-center justify-center gap-2 px-4 py-2.5 rounded-md border border-border-subtle text-navy-primary text-sm font-semibold"
+                className="flex items-center justify-center gap-2 px-4 py-2.5 rounded-md border border-navy-primary text-navy-primary text-sm font-semibold"
               >
                 <Phone className="w-4 h-4 text-luxury-gold" />
                 <span>{phone}</span>
@@ -184,7 +179,7 @@ export function SiteHeader({ locale, dict, settings }: SiteHeaderProps) {
             <Link
               href={`/${locale}/contact-us#enquiry-form`}
               onClick={() => setMobileOpen(false)}
-              className="flex items-center justify-center px-4 py-2.5 rounded-md bg-luxury-gold text-navy-primary text-sm font-semibold"
+              className="flex items-center justify-center px-4 py-2.5 rounded-md bg-luxury-gold hover:bg-luxury-gold-hover text-navy-secondary text-sm font-semibold transition-colors"
             >
               {dict.nav.enquireNow}
             </Link>

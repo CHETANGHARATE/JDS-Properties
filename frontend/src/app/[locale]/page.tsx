@@ -117,13 +117,13 @@ export default async function HomePage({
           aria-hidden="true"
         />
         <div
-          className="absolute inset-0 bg-navy-primary/78"
+          className="absolute inset-0 bg-navy-secondary/80"
           aria-hidden="true"
         />
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-14 lg:pt-24 lg:pb-20 space-y-10">
           <div className="max-w-3xl space-y-5">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-luxury-gold/50 bg-navy-secondary/70 text-xs font-medium text-luxury-gold tracking-wide">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-luxury-gold/60 bg-navy-primary/90 text-xs font-medium text-luxury-gold tracking-wide">
               <span>{dict.hero.badge}</span>
             </div>
             <h1 className="font-serif text-3xl sm:text-5xl font-bold leading-tight tracking-tight text-white">
@@ -135,14 +135,14 @@ export default async function HomePage({
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <Link
                 href={`/${locale}/buy-property`}
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-luxury-gold hover:bg-luxury-gold-hover text-navy-primary font-semibold text-sm transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-luxury-gold hover:bg-luxury-gold-hover text-navy-secondary font-semibold text-sm transition-colors"
               >
                 <span>{dict.hero.ctaPrimary}</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <a
                 href="#home-contact"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-md border border-white/35 hover:border-luxury-gold text-white font-semibold text-sm transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-white/10 border border-white/40 hover:border-luxury-gold text-white font-semibold text-sm transition-colors"
               >
                 <span>{dict.hero.ctaSecondary}</span>
               </a>
@@ -313,7 +313,7 @@ export default async function HomePage({
             </p>
             <Link
               href={`/${locale}/about-us`}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-navy-primary hover:bg-navy-secondary text-white text-sm font-semibold transition-colors"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-navy-primary hover:bg-navy-hover text-white text-sm font-semibold transition-colors"
             >
               <span>{dict.home.learnMore}</span>
               <ArrowRight className="w-4 h-4 text-luxury-gold" />

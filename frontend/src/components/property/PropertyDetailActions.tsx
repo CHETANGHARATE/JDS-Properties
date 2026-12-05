@@ -52,7 +52,7 @@ export function PropertyDetailActions({
         {phone ? (
           <a
             href={`tel:${phone.replace(/\s+/g, "")}`}
-            className="h-10 rounded-md bg-navy-primary hover:bg-navy-secondary text-white text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-1.5 transition-colors"
+            className="h-10 rounded-md bg-navy-primary hover:bg-navy-hover text-white text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-1.5 transition-colors"
           >
             <Phone className="w-4 h-4 text-luxury-gold" />
             <span>{dict.property.callNow}</span>
@@ -61,7 +61,7 @@ export function PropertyDetailActions({
           <button
             type="button"
             onClick={() => focusEnquiryForm(listingType === "rent" ? "rent_property" : "buy_property")}
-            className="h-10 rounded-md bg-navy-primary hover:bg-navy-secondary text-white text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
+            className="h-10 rounded-md bg-navy-primary hover:bg-navy-hover text-white text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
           >
             <Phone className="w-4 h-4 text-luxury-gold" />
             <span>{dict.property.callNow}</span>
@@ -92,7 +92,7 @@ export function PropertyDetailActions({
         <button
           type="button"
           onClick={() => focusEnquiryForm("site_visit_request")}
-          className="h-10 rounded-md bg-luxury-gold hover:bg-luxury-gold-hover text-navy-primary text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
+          className="h-10 rounded-md bg-luxury-gold hover:bg-luxury-gold-hover text-navy-secondary text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
         >
           <Calendar className="w-4 h-4" />
           <span>{dict.property.scheduleVisit}</span>
@@ -101,9 +101,9 @@ export function PropertyDetailActions({
         <button
           type="button"
           onClick={() => focusEnquiryForm(listingType === "rent" ? "rent_property" : "buy_property")}
-          className="h-10 rounded-md border border-navy-primary text-navy-primary hover:bg-surface-grey text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
+          className="h-10 rounded-md bg-white border border-navy-primary text-navy-primary hover:bg-surface-grey text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
         >
-          <Send className="w-4 h-4" />
+          <Send className="w-4 h-4 text-luxury-gold" />
           <span>{dict.property.sendEnquiry}</span>
         </button>
       </div>

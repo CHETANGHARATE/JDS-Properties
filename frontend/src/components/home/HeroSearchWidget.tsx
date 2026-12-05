@@ -156,7 +156,7 @@ export function HeroSearchWidget({
 
       <button
         type="submit"
-        className="h-11 w-full rounded-md bg-luxury-gold hover:bg-luxury-gold-hover text-navy-primary font-semibold text-sm inline-flex items-center justify-center gap-2 transition-colors cursor-pointer"
+        className="h-11 w-full rounded-md bg-luxury-gold hover:bg-luxury-gold-hover text-navy-secondary font-semibold text-sm inline-flex items-center justify-center gap-2 transition-colors cursor-pointer"
       >
         <Search className="w-4 h-4" />
         <span>{dict.search.searchBtn}</span>

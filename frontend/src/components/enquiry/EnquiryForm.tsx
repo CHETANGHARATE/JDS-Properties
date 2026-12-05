@@ -283,7 +283,7 @@ export function EnquiryForm({
       <button
         type="submit"
         disabled={submitting}
-        className="w-full h-11 rounded-md bg-navy-primary hover:bg-navy-secondary text-white font-semibold text-sm inline-flex items-center justify-center gap-2 transition-colors disabled:opacity-60 cursor-pointer"
+        className="w-full h-11 rounded-md bg-navy-primary hover:bg-navy-hover text-white font-semibold text-sm inline-flex items-center justify-center gap-2 transition-colors disabled:opacity-60 cursor-pointer"
       >
         <Send className="w-4 h-4 text-luxury-gold" />
         <span>{submitting ? dict.forms.submitting : dict.forms.submitEnquiry}</span>

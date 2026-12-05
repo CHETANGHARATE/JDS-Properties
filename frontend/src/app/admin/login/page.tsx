@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Lock, LogIn } from "lucide-react";
+import { LogIn } from "lucide-react";
 import { apiRequest, ensureCsrfCookie, type ApiRequestError } from "@/lib/api-client";
 import { useAdminAuth } from "@/components/admin/AdminAuthProvider";
 
@@ -38,12 +38,17 @@ export default function AdminLoginPage() {
   };
 
   return (
-    <div className="min-h-screen bg-navy-primary flex items-center justify-center p-4">
-      <div className="max-w-md w-full bg-white rounded-lg shadow-2xl border-t-4 border-luxury-gold p-8 space-y-6">
+    <div className="min-h-screen bg-navy-secondary flex items-center justify-center p-4">
+      <div className="max-w-md w-full bg-white rounded-lg shadow-xl border-t-4 border-luxury-gold p-8 space-y-6">
         <div className="text-center space-y-2">
-          <div className="w-12 h-12 rounded-md bg-navy-primary mx-auto flex items-center justify-center border border-luxury-gold">
-            <Lock className="w-5 h-5 text-luxury-gold" />
-          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/jds-logo.png"
+            alt="JDS Properties"
+            width={72}
+            height={72}
+            className="w-18 h-18 object-contain mx-auto"
+          />
           <h1 className="font-serif text-2xl font-bold text-navy-primary">
             JDS Properties — Admin CRM
           </h1>
@@ -70,7 +75,7 @@ export default function AdminLoginPage() {
               autoComplete="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="w-full h-10 rounded-md border border-border-subtle px-3 text-sm focus:outline-none focus:ring-2 focus:ring-luxury-gold"
+              className="w-full h-10 rounded-md border border-border-subtle px-3 text-sm text-ink-dark focus:outline-none focus:ring-2 focus:ring-luxury-gold focus:border-luxury-gold"
             />
           </div>
 
@@ -85,7 +90,7 @@ export default function AdminLoginPage() {
               autoComplete="current-password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="w-full h-10 rounded-md border border-border-subtle px-3 text-sm focus:outline-none focus:ring-2 focus:ring-luxury-gold"
+              className="w-full h-10 rounded-md border border-border-subtle px-3 text-sm text-ink-dark focus:outline-none focus:ring-2 focus:ring-luxury-gold focus:border-luxury-gold"
             />
           </div>
 
@@ -101,7 +106,7 @@ export default function AdminLoginPage() {
             </label>
             <Link
               href="/admin/forgot-password"
-              className="text-navy-primary hover:text-luxury-gold-hover font-medium"
+              className="text-navy-primary hover:text-luxury-gold font-medium transition-colors"
             >
               Forgot Password?
             </Link>
@@ -110,7 +115,7 @@ export default function AdminLoginPage() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full h-11 rounded-md bg-navy-primary hover:bg-navy-secondary text-white font-semibold text-sm inline-flex items-center justify-center gap-2 transition-colors disabled:opacity-60 cursor-pointer"
+            className="w-full h-11 rounded-md bg-navy-primary hover:bg-navy-hover text-white font-semibold text-sm inline-flex items-center justify-center gap-2 transition-colors disabled:opacity-60 cursor-pointer"
           >
             <LogIn className="w-4 h-4 text-luxury-gold" />
             <span>{loading ? "Signing in..." : "Sign In"}</span>

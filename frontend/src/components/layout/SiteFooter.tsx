@@ -24,6 +24,7 @@ export function SiteFooter({ locale, dict, settings }: SiteFooterProps) {
   const footerAbout =
     locale === "en" ? settings.footer_about_text || dict.home.aboutLead : dict.home.aboutLead;
   const hours = settings.business_hours?.trim();
+  const logoSrc = settings.logo_url?.trim() || "/images/jds-logo.png";
 
   const socialLinks = [
     { label: "Facebook", url: settings.facebook_url?.trim() },
@@ -34,27 +35,42 @@ export function SiteFooter({ locale, dict, settings }: SiteFooterProps) {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-navy-primary text-white border-t-4 border-luxury-gold">
+    <footer className="bg-navy-secondary text-white border-t-4 border-luxury-gold">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
-        {/* Column 1: Company Introduction */}
+        {/* Column 1: Official Logo & Company Introduction */}
         <div className="space-y-4">
-          <div>
-            <h3 className="font-serif text-2xl font-bold text-white tracking-tight">
-              {companyName}
-            </h3>
-            <p className="text-xs text-luxury-gold font-medium mt-1">{tagline}</p>
+          <div className="flex items-center gap-3">
+            <Link
+              href={`/${locale}`}
+              className="bg-white rounded-md p-1.5 inline-flex items-center justify-center border border-luxury-gold/50 shrink-0"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={logoSrc}
+                alt={companyName}
+                width={56}
+                height={56}
+                className="h-13 w-13 object-contain"
+              />
+            </Link>
+            <div>
+              <h3 className="font-serif text-2xl font-bold text-white tracking-tight">
+                {companyName}
+              </h3>
+              <p className="text-xs text-luxury-gold font-medium mt-0.5">{tagline}</p>
+            </div>
           </div>
-          <p className="text-sm text-white/75 leading-relaxed">
+          <p className="text-sm text-white/80 leading-relaxed">
             {footerAbout}
           </p>
         </div>
 
         {/* Column 2: Quick Links */}
         <div>
-          <h4 className="text-sm font-semibold uppercase tracking-wider text-luxury-gold mb-4">
+          <h4 className="text-sm font-semibold uppercase tracking-wider text-luxury-gold pb-2 mb-4 border-b border-white/10">
             {dict.footer.quickLinks}
           </h4>
-          <ul className="space-y-2.5 text-sm text-white/80">
+          <ul className="space-y-2.5 text-sm text-white/85">
             <li>
               <Link href={`/${locale}`} className="hover:text-luxury-gold transition-colors">
                 {dict.nav.home}
@@ -90,10 +106,10 @@ export function SiteFooter({ locale, dict, settings }: SiteFooterProps) {
 
         {/* Column 3: Property Categories */}
         <div>
-          <h4 className="text-sm font-semibold uppercase tracking-wider text-luxury-gold mb-4">
+          <h4 className="text-sm font-semibold uppercase tracking-wider text-luxury-gold pb-2 mb-4 border-b border-white/10">
             {dict.footer.categories}
           </h4>
-          <ul className="space-y-2.5 text-sm text-white/80">
+          <ul className="space-y-2.5 text-sm text-white/85">
             <li>
               <Link href={`/${locale}/buy-property?category=flat,apartment`} className="hover:text-luxury-gold transition-colors">
                 {dict.categories.flatsApartments}
@@ -129,15 +145,15 @@ export function SiteFooter({ locale, dict, settings }: SiteFooterProps) {
 
         {/* Column 4: Contact Information & Socials */}
         <div className="space-y-3">
-          <h4 className="text-sm font-semibold uppercase tracking-wider text-luxury-gold mb-4">
+          <h4 className="text-sm font-semibold uppercase tracking-wider text-luxury-gold pb-2 mb-4 border-b border-white/10">
             {dict.footer.contactInfo}
           </h4>
-          <div className="flex items-start gap-2.5 text-sm text-white/80">
+          <div className="flex items-start gap-2.5 text-sm text-white/85">
             <MapPin className="w-4 h-4 text-luxury-gold shrink-0 mt-0.5" />
             <span>{address}</span>
           </div>
           {phone && (
-            <div className="flex items-center gap-2.5 text-sm text-white/80">
+            <div className="flex items-center gap-2.5 text-sm text-white/85">
               <Phone className="w-4 h-4 text-luxury-gold shrink-0" />
               <a href={`tel:${phone.replace(/\s+/g, "")}`} className="hover:text-luxury-gold transition-colors">
                 {phone}
@@ -145,7 +161,7 @@ export function SiteFooter({ locale, dict, settings }: SiteFooterProps) {
             </div>
           )}
           {email && (
-            <div className="flex items-center gap-2.5 text-sm text-white/80">
+            <div className="flex items-center gap-2.5 text-sm text-white/85">
               <Mail className="w-4 h-4 text-luxury-gold shrink-0" />
               <a href={`mailto:${email}`} className="hover:text-luxury-gold transition-colors">
                 {email}
@@ -153,7 +169,7 @@ export function SiteFooter({ locale, dict, settings }: SiteFooterProps) {
             </div>
           )}
           {hours && (
-            <div className="flex items-center gap-2.5 text-sm text-white/80">
+            <div className="flex items-center gap-2.5 text-sm text-white/85">
               <Clock className="w-4 h-4 text-luxury-gold shrink-0" />
               <span>{hours}</span>
             </div>
@@ -183,8 +199,8 @@ export function SiteFooter({ locale, dict, settings }: SiteFooterProps) {
       </div>
 
       {/* Bottom Legal Bar */}
-      <div className="border-t border-white/10 bg-navy-primary/90">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/65">
+      <div className="border-t border-white/10 bg-navy-secondary">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/70">
           <div>
             &copy; {year} {companyName}. {dict.footer.rights}
           </div>

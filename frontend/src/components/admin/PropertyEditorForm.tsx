@@ -920,7 +920,7 @@ export function PropertyEditorForm({ existingProperty }: PropertyEditorFormProps
             Image Gallery Manager
           </h2>
           {isEdit ? (
-            <label className="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-navy-primary text-white text-xs font-semibold cursor-pointer hover:bg-navy-secondary">
+            <label className="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-navy-primary text-white text-xs font-semibold cursor-pointer hover:bg-navy-hover transition-colors">
               <Upload className="w-4 h-4 text-luxury-gold" />
               <span>{uploadingImages ? "Uploading..." : "Upload Images"}</span>
               <input
@@ -1012,7 +1012,7 @@ export function PropertyEditorForm({ existingProperty }: PropertyEditorFormProps
           type="button"
           disabled={saving}
           onClick={() => void handleSave("published")}
-          className="px-6 py-2.5 rounded-md bg-navy-primary hover:bg-navy-secondary text-white text-sm font-semibold inline-flex items-center gap-2 cursor-pointer"
+          className="px-6 py-2.5 rounded-md bg-navy-primary hover:bg-navy-hover text-white text-sm font-semibold inline-flex items-center gap-2 transition-colors cursor-pointer"
         >
           <Save className="w-4 h-4 text-luxury-gold" />
           <span>{saving ? "Saving..." : isEdit ? "Update & Publish" : "Save & Publish"}</span>

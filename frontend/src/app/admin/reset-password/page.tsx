@@ -43,7 +43,17 @@ function ResetPasswordForm() {
 
   return (
     <div className="max-w-md w-full bg-white rounded-lg shadow-2xl border-t-4 border-luxury-gold p-8 space-y-6">
-      <h1 className="font-serif text-2xl font-bold text-navy-primary">Set New Password</h1>
+      <div className="text-center space-y-2">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/images/jds-logo.png"
+          alt="JDS Properties"
+          width={64}
+          height={64}
+          className="w-16 h-16 object-contain mx-auto"
+        />
+        <h1 className="font-serif text-2xl font-bold text-navy-primary">Set New Password</h1>
+      </div>
 
       {successMsg ? (
         <div className="space-y-4">
@@ -52,7 +62,7 @@ function ResetPasswordForm() {
           </div>
           <Link
             href="/admin/login"
-            className="block w-full text-center py-2.5 rounded-md bg-navy-primary text-white text-sm font-semibold"
+            className="block w-full text-center py-2.5 rounded-md bg-navy-primary hover:bg-navy-hover text-white text-sm font-semibold transition-colors"
           >
             Go to Sign In
           </Link>
@@ -101,7 +111,7 @@ function ResetPasswordForm() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full h-11 rounded-md bg-navy-primary text-white text-sm font-semibold inline-flex items-center justify-center gap-2 cursor-pointer"
+            className="w-full h-11 rounded-md bg-navy-primary hover:bg-navy-hover text-white text-sm font-semibold inline-flex items-center justify-center gap-2 transition-colors cursor-pointer"
           >
             <KeyRound className="w-4 h-4 text-luxury-gold" />
             <span>{loading ? "Updating..." : "Reset Password"}</span>
@@ -114,7 +124,7 @@ function ResetPasswordForm() {
 
 export default function AdminResetPasswordPage() {
   return (
-    <div className="min-h-screen bg-navy-primary flex items-center justify-center p-4">
+    <div className="min-h-screen bg-navy-secondary flex items-center justify-center p-4">
       <Suspense fallback={<div className="text-white text-sm">Loading...</div>}>
         <ResetPasswordForm />
       </Suspense>

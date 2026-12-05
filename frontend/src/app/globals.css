@@ -1,20 +1,22 @@
 @import "tailwindcss";
 
 :root {
-  --jds-navy-primary: #10243A;
-  --jds-navy-secondary: #1B344D;
-  --jds-gold: #C5A45B;
-  --jds-gold-hover: #B39249;
+  --jds-navy-primary: #0B2B50;
+  --jds-navy-secondary: #071D36;
+  --jds-navy-hover: #133B6B;
+  --jds-gold: #C69A3B;
+  --jds-gold-hover: #D6AD56;
   --jds-white: #FFFFFF;
-  --jds-bg-grey: #F4F5F7;
-  --jds-text-dark: #243447;
-  --jds-text-muted: #718096;
-  --jds-border: #E2E8F0;
+  --jds-bg-grey: #F4F6F9;
+  --jds-text-dark: #253247;
+  --jds-text-muted: #6B7280;
+  --jds-border: #E5E7EB;
 }
 
 @theme inline {
   --color-navy-primary: var(--jds-navy-primary);
   --color-navy-secondary: var(--jds-navy-secondary);
+  --color-navy-hover: var(--jds-navy-hover);
   --color-luxury-gold: var(--jds-gold);
   --color-luxury-gold-hover: var(--jds-gold-hover);
   --color-surface-white: var(--jds-white);

@@ -125,7 +125,7 @@ export default function AdminPropertiesPage() {
           {hasPermission("properties.create") && (
             <Link
               href="/admin/properties/new"
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-md bg-navy-primary hover:bg-navy-secondary text-white text-sm font-semibold"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-md bg-navy-primary hover:bg-navy-hover text-white text-sm font-semibold transition-colors"
             >
               <Plus className="w-4 h-4 text-luxury-gold" />
               <span>Add Property</span>

@@ -418,7 +418,7 @@ export function PropertyListingExplorer({
           <div className="flex items-end">
             <button
               type="submit"
-              className="w-full h-10 rounded-md bg-navy-primary hover:bg-navy-secondary text-white font-semibold text-sm inline-flex items-center justify-center gap-2 transition-colors cursor-pointer"
+              className="w-full h-10 rounded-md bg-navy-primary hover:bg-navy-hover text-white font-semibold text-sm inline-flex items-center justify-center gap-2 transition-colors cursor-pointer"
             >
               <Search className="w-4 h-4 text-luxury-gold" />
               <span>{dict.search.searchBtn}</span>
@@ -478,7 +478,7 @@ export function PropertyListingExplorer({
           <button
             type="button"
             onClick={() => void fetchFiltered(page)}
-            className="px-4 py-2 rounded-md bg-navy-primary text-white text-xs font-semibold cursor-pointer"
+            className="px-4 py-2 rounded-md bg-navy-primary hover:bg-navy-hover text-white text-xs font-semibold transition-colors cursor-pointer"
           >
             Retry
           </button>
@@ -495,7 +495,7 @@ export function PropertyListingExplorer({
           <button
             type="button"
             onClick={handleReset}
-            className="mt-2 inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-navy-primary text-white text-xs font-semibold cursor-pointer"
+            className="mt-2 inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-navy-primary hover:bg-navy-hover text-white text-xs font-semibold transition-colors cursor-pointer"
           >
             <RotateCcw className="w-3.5 h-3.5 text-luxury-gold" />
             <span>{dict.search.resetFilters}</span>

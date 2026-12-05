@@ -245,7 +245,7 @@ export default function AdminSettingsPage() {
 
             <button
               type="submit"
-              className="px-6 py-2.5 rounded-md bg-navy-primary text-white text-sm font-semibold inline-flex items-center gap-2 cursor-pointer"
+              className="px-6 py-2.5 rounded-md bg-navy-primary hover:bg-navy-hover text-white text-sm font-semibold inline-flex items-center gap-2 transition-colors cursor-pointer"
             >
               <Save className="w-4 h-4 text-luxury-gold" />
               <span>Save Website Settings</span>
@@ -376,7 +376,7 @@ export default function AdminSettingsPage() {
               <div>
                 <button
                   type="submit"
-                  className="px-6 py-2.5 rounded-md bg-navy-primary text-white text-sm font-semibold inline-flex items-center gap-2 cursor-pointer"
+                  className="px-6 py-2.5 rounded-md bg-navy-primary hover:bg-navy-hover text-white text-sm font-semibold inline-flex items-center gap-2 transition-colors cursor-pointer"
                 >
                   <Save className="w-4 h-4 text-luxury-gold" />
                   <span>Save SMTP Configuration</span>

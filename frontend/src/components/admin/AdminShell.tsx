@@ -54,13 +54,25 @@ export function AdminShell({ title, children }: AdminShellProps) {
 
   const renderSidebarContent = () => (
     <div className="flex flex-col h-full bg-navy-primary text-white">
-      <div className="p-5 border-b border-white/10 flex items-center justify-between">
-        <div>
-          <div className="font-serif text-xl font-bold text-white tracking-tight">
-            JDS Properties
+      <div className="p-4 border-b border-white/10 flex items-center justify-between gap-2 bg-navy-secondary">
+        <div className="flex items-center gap-3 min-w-0">
+          <div className="bg-white rounded-md p-1 shrink-0 border border-luxury-gold/50">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/jds-logo.png"
+              alt="JDS Properties"
+              width={36}
+              height={36}
+              className="w-9 h-9 object-contain"
+            />
           </div>
-          <div className="text-[11px] uppercase tracking-widest text-luxury-gold">
-            Admin CRM
+          <div className="min-w-0">
+            <div className="font-serif text-lg font-bold text-white tracking-tight truncate">
+              JDS Properties
+            </div>
+            <div className="text-[10px] uppercase tracking-widest text-luxury-gold font-semibold">
+              Admin CRM
+            </div>
           </div>
         </div>
         <button
@@ -84,8 +96,8 @@ export function AdminShell({ title, children }: AdminShellProps) {
               onClick={() => setSidebarOpen(false)}
               className={`flex items-center gap-3 px-3.5 py-2.5 rounded-md text-sm font-medium transition-colors ${
                 active
-                  ? "bg-navy-secondary text-luxury-gold border-l-2 border-luxury-gold"
-                  : "text-white/80 hover:bg-navy-secondary/60 hover:text-white"
+                  ? "bg-navy-secondary text-luxury-gold border-l-2 border-luxury-gold font-semibold"
+                  : "text-white/85 hover:bg-navy-hover hover:text-white"
               }`}
             >
               <Icon className="w-4 h-4 shrink-0" />
@@ -95,23 +107,23 @@ export function AdminShell({ title, children }: AdminShellProps) {
         })}
       </nav>
 
-      <div className="p-4 border-t border-white/10 space-y-3">
+      <div className="p-4 border-t border-white/10 space-y-3 bg-navy-secondary/50">
         <Link
           href="/en"
           target="_blank"
-          className="flex items-center justify-between px-3 py-2 rounded-md bg-navy-secondary/60 text-xs text-white/85 hover:text-luxury-gold transition-colors"
+          className="flex items-center justify-between px-3 py-2 rounded-md bg-navy-secondary text-xs text-white/90 hover:text-luxury-gold border border-white/10 transition-colors"
         >
           <span>View Public Website</span>
-          <ExternalLink className="w-3.5 h-3.5" />
+          <ExternalLink className="w-3.5 h-3.5 text-luxury-gold" />
         </Link>
         <div className="text-xs text-white/70 truncate">
           <div className="font-semibold text-white truncate">{user.name}</div>
-          <div className="truncate">{user.roles[0]?.name ?? "Team Member"}</div>
+          <div className="truncate text-luxury-gold/90">{user.roles[0]?.name ?? "Team Member"}</div>
         </div>
         <button
           type="button"
           onClick={() => void logout()}
-          className="w-full flex items-center justify-center gap-2 px-3 py-2 rounded-md border border-white/20 text-xs font-semibold text-white hover:border-luxury-gold hover:text-luxury-gold transition-colors cursor-pointer"
+          className="w-full flex items-center justify-center gap-2 px-3 py-2 rounded-md border border-white/25 text-xs font-semibold text-white hover:border-luxury-gold hover:text-luxury-gold transition-colors cursor-pointer"
         >
           <LogOut className="w-3.5 h-3.5" />
           <span>Sign Out</span>
