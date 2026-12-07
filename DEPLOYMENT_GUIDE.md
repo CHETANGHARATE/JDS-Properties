@@ -57,10 +57,11 @@ QUEUE_CONNECTION=database
 FILESYSTEM_DISK=public # or s3 (configure AWS_* keys if using S3)
 ```
 
-Run migrations, production seeders (do **not** run `DemoDataSeeder` in production), storage link, and Super Admin provisioning:
+Run migrations, production seeders (`RolesAndPermissionsSeeder`, `TaxonomySeeder`, `WebsiteContentSeeder`), storage link, Super Admin provisioning, and optionally populate the 12 showcase sample listings (`JDS-0001`–`JDS-0012`):
 ```bash
 php artisan migrate --force
 php artisan db:seed --force
+php artisan jds:seed-showcase-properties --confirm-production
 php artisan storage:link
 php artisan jds:create-super-admin
 php artisan config:cache

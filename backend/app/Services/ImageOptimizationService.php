@@ -68,6 +68,14 @@ class ImageOptimizationService
 
     public function deleteStoredFiles(?string $diskName, ?string $path, ?string $thumbnailPath = null): void
     {
+        if (
+            $diskName === 'static'
+            || str_starts_with((string) $path, '/images/')
+            || str_starts_with((string) $thumbnailPath, '/images/')
+        ) {
+            return;
+        }
+
         $disk = Storage::disk($diskName ?: $this->diskName());
 
         if ($path && $disk->exists($path)) {

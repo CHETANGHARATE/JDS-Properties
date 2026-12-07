@@ -36,6 +36,10 @@ class PropertyImage extends Model
 
     public function url(): string
     {
+        if ($this->isDirectAssetPath($this->path)) {
+            return $this->path;
+        }
+
         return Storage::disk($this->disk ?: 'public')->url($this->path);
     }
 
@@ -43,6 +47,22 @@ class PropertyImage extends Model
     {
         $target = $this->thumbnail_path ?: $this->path;
 
+        if ($this->isDirectAssetPath($target)) {
+            return $target;
+        }
+
         return Storage::disk($this->disk ?: 'public')->url($target);
+    }
+
+    private function isDirectAssetPath(?string $path): bool
+    {
+        if (! $path) {
+            return false;
+        }
+
+        return $this->disk === 'static'
+            || str_starts_with($path, '/images/')
+            || str_starts_with($path, 'http://')
+            || str_starts_with($path, 'https://');
     }
 }
