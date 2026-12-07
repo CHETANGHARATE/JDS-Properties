@@ -6,6 +6,7 @@ import { Edit, Eye, Plus, Search, Star, Trash2 } from "lucide-react";
 import { apiRequest } from "@/lib/api-client";
 import { AdminShell } from "@/components/admin/AdminShell";
 import { useAdminAuth } from "@/components/admin/AdminAuthProvider";
+import { isSampleListing } from "@/lib/property-media";
 import type { PaginatedResponse, PropertyItem } from "@/types";
 
 export default function AdminPropertiesPage() {
@@ -133,6 +134,17 @@ export default function AdminPropertiesPage() {
           )}
         </div>
 
+        {/* Sample Listings Identification Banner */}
+        {items.some((p) => isSampleListing(p.property_code)) && (
+          <div className="rounded-md border border-luxury-gold/40 bg-luxury-gold/10 px-4 py-2.5 text-xs text-navy-primary flex flex-wrap items-center justify-between gap-2">
+            <span>
+              Listings marked with <strong>Sample</strong> are starter showcase entries (JDS-0001 to
+              JDS-0012). You can edit, unpublish, or remove them anytime without affecting new
+              listings.
+            </span>
+          </div>
+        )}
+
         {/* Table */}
         <div className="bg-white rounded-lg border border-border-subtle overflow-hidden">
           <div className="overflow-x-auto">
@@ -165,7 +177,17 @@ export default function AdminPropertiesPage() {
                   items.map((prop) => (
                     <tr key={prop.id} className="hover:bg-surface-grey/40">
                       <td className="p-3.5 font-bold text-navy-primary whitespace-nowrap">
-                        {prop.property_code}
+                        <div className="inline-flex items-center gap-1.5">
+                          <span>{prop.property_code}</span>
+                          {isSampleListing(prop.property_code) && (
+                            <span
+                              className="px-1.5 py-0.5 rounded bg-luxury-gold/20 text-navy-secondary border border-luxury-gold/40 text-[10px] font-semibold uppercase tracking-wide"
+                              title="Seeded sample listing — edit or delete anytime"
+                            >
+                              Sample
+                            </span>
+                          )}
+                        </div>
                       </td>
                       <td className="p-3.5 max-w-xs">
                         <div className="font-semibold text-ink-dark truncate">{prop.title}</div>

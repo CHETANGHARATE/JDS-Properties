@@ -28,8 +28,148 @@
   --font-serif: "Cormorant Garamond", "Noto Sans Devanagari", Georgia, serif;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 body {
   background-color: var(--jds-white);
   color: var(--jds-text-dark);
   font-family: var(--font-sans);
+}
+
+@keyframes jdsKenBurns {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.07);
+  }
+}
+
+@keyframes jdsFloatGentle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2.5px);
+  }
+}
+
+@keyframes jdsPulseTrust {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+@keyframes jdsKeyTurn {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  45% {
+    transform: rotate(-12deg) scale(1.05);
+  }
+}
+
+@keyframes jdsPinDrop {
+  0% {
+    transform: translateY(-5px) scale(0.92);
+  }
+  65% {
+    transform: translateY(1px) scale(1.04);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes jdsBreezeSway {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  35% {
+    transform: rotate(-5deg);
+  }
+  70% {
+    transform: rotate(4deg);
+  }
+}
+
+@keyframes jdsCheckPop {
+  0% {
+    transform: scale(0.78);
+    opacity: 0.4;
+  }
+  70% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .jds-ken-burns {
+    animation: jdsKenBurns 4.5s ease-out forwards;
+  }
+
+  .jds-service-float {
+    animation: jdsFloatGentle 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  }
+
+  .jds-service-pulse {
+    animation: jdsPulseTrust 2.8s cubic-bezier(0.22, 1, 0.36, 1) 1;
+  }
+
+  .group:hover .jds-service-pulse {
+    animation: jdsPulseTrust 1s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  }
+
+  .jds-service-turn {
+    animation: jdsKeyTurn 2.2s cubic-bezier(0.22, 1, 0.36, 1) 1;
+  }
+
+  .group:hover .jds-service-turn {
+    transform: rotate(-16deg) scale(1.08);
+  }
+
+  .jds-service-drop {
+    animation: jdsPinDrop 0.8s cubic-bezier(0.22, 1, 0.36, 1) 1;
+  }
+
+  .group:hover .jds-service-drop {
+    transform: translateY(-2px) scale(1.08);
+  }
+
+  .jds-service-sway {
+    animation: jdsBreezeSway 4s ease-in-out infinite;
+  }
+
+  .jds-service-check {
+    animation: jdsCheckPop 0.75s cubic-bezier(0.22, 1, 0.36, 1) 1;
+  }
+
+  .group:hover .jds-service-check {
+    transform: scale(1.12);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jds-ken-burns,
+  .jds-service-float,
+  .jds-service-pulse,
+  .jds-service-turn,
+  .jds-service-drop,
+  .jds-service-sway,
+  .jds-service-check {
+    animation: none !important;
+    transform: none !important;
+  }
 }

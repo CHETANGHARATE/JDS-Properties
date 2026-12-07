@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, Bath, BedDouble, MapPin, Maximize2 } from "lucide-react";
 import type { Dictionary } from "@/i18n/config";
+import { resolvePropertyCardImage } from "@/lib/property-media";
 import type { Locale, PropertyItem } from "@/types";
 
 interface PropertyCardProps {
@@ -10,10 +11,7 @@ interface PropertyCardProps {
 }
 
 export function PropertyCard({ property, locale, dict }: PropertyCardProps) {
-  const imageUrl =
-    property.primary_image?.thumbnail_url ||
-    property.primary_image?.url ||
-    "/images/about-estate.jpg";
+  const imageUrl = resolvePropertyCardImage(property);
 
   const locationText = [property.area_locality, property.city, property.state]
     .filter(Boolean)
@@ -23,7 +21,7 @@ export function PropertyCard({ property, locale, dict }: PropertyCardProps) {
   const areaUnit = property.property_area_unit ?? property.land_area_unit;
 
   return (
-    <article className="group bg-white rounded-lg border border-border-subtle overflow-hidden shadow-xs hover:shadow-md hover:border-luxury-gold transition-all duration-300 flex flex-col">
+    <article className="group bg-white rounded-lg border border-border-subtle overflow-hidden shadow-xs hover:shadow-lg hover:-translate-y-1 hover:border-luxury-gold transition-all duration-300 flex flex-col">
       <Link
         href={`/${locale}/property/${property.slug}`}
         className="relative aspect-[4/3] w-full overflow-hidden bg-surface-grey block"
@@ -33,7 +31,13 @@ export function PropertyCard({ property, locale, dict }: PropertyCardProps) {
           src={imageUrl}
           alt={property.primary_image?.alt_text || property.title}
           loading="lazy"
-          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+          decoding="async"
+          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+        />
+
+        <div
+          className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-navy-secondary/55 to-transparent pointer-events-none"
+          aria-hidden="true"
         />
 
         <div className="absolute top-3 left-3 flex flex-wrap gap-1.5">
@@ -102,10 +106,10 @@ export function PropertyCard({ property, locale, dict }: PropertyCardProps) {
 
           <Link
             href={`/${locale}/property/${property.slug}`}
-            className="inline-flex items-center gap-1 text-xs font-semibold text-navy-primary hover:text-luxury-gold shrink-0 transition-colors"
+            className="inline-flex items-center gap-1 text-xs font-semibold text-navy-primary hover:text-luxury-gold shrink-0 transition-colors group/link"
           >
             <span>{dict.property.viewDetails}</span>
-            <ArrowRight className="w-3.5 h-3.5" />
+            <ArrowRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover/link:translate-x-0.5 group-hover:translate-x-0.5" />
           </Link>
         </div>
       </div>

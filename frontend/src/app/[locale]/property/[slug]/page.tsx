@@ -9,6 +9,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { PropertyGallery } from "@/components/property/PropertyGallery";
 import { PropertyDetailActions } from "@/components/property/PropertyDetailActions";
 import { PropertyCard } from "@/components/property/PropertyCard";
+import { resolvePropertyCardImage, resolvePropertyGalleryImages } from "@/lib/property-media";
 import type { Locale } from "@/types";
 
 export async function generateMetadata({
@@ -31,7 +32,7 @@ export async function generateMetadata({
     title: property.seo_title || `${property.title} | JDS Properties`,
     description: property.seo_description || property.description,
     alternateSlugs: property.alternate_slugs,
-    ogImage: property.primary_image?.url,
+    ogImage: resolvePropertyCardImage(property),
   });
 }
 
@@ -203,7 +204,10 @@ export default async function PropertyDetailsPage({
           <div className="lg:col-span-8 space-y-6">
             {/* Image Gallery */}
             <div className="bg-white rounded-lg border border-border-subtle p-4">
-              <PropertyGallery images={property.images} title={property.title} />
+              <PropertyGallery
+                images={resolvePropertyGalleryImages(property)}
+                title={property.title}
+              />
             </div>
 
             {/* Description */}

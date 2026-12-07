@@ -63,15 +63,20 @@
     "ctaHeadline": "Let's Find the Right Property for You!",
     "ctaSubtext": "Share your requirements with our advisory team and receive curated property options without registration.",
     "contactTitle": "Get in Touch with JDS Properties",
-    "contactSubtitle": "Speak with our team for property guidance, site visits, or owner consultations."
+    "contactSubtitle": "Speak with our team for property guidance, site visits, or owner consultations.",
+    "statsListings": "Active Listings",
+    "statsLocations": "Locations",
+    "statsCategories": "Categories",
+    "listingSingular": "Listing",
+    "listingPlural": "Listings"
   },
   "categories": {
-    "flatsApartments": "Flats & Apartments",
-    "villasBungalows": "Villas & Bungalows",
-    "residential": "Residential Properties",
+    "flatsApartments": "Residential Apartments",
+    "villasBungalows": "Luxury Villas",
+    "residential": "Independent Houses",
     "commercial": "Commercial Properties",
     "agriculturalLand": "Agricultural Land",
-    "naPlots": "NA Plots",
+    "naPlots": "Residential Plots",
     "farmhousePlots": "Farmhouse Plots",
     "farmhouses": "Farmhouses"
   },

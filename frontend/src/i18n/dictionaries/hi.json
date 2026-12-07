@@ -63,15 +63,20 @@
     "ctaHeadline": "आइए, आपके लिए सही संपत्ति खोजें!",
     "ctaSubtext": "बिना पंजीकरण के अपनी आवश्यकता साझा करें और उपयुक्त प्रॉपर्टी विकल्प प्राप्त करें।",
     "contactTitle": "जेडीएस प्रॉपर्टीज से संपर्क करें",
-    "contactSubtitle": "साइट विज़िट, खरीदारी, बिक्री या सलाह के लिए हमारी टीम से जुड़ें।"
+    "contactSubtitle": "साइट विज़िट, खरीदारी, बिक्री या सलाह के लिए हमारी टीम से जुड़ें।",
+    "statsListings": "सक्रिय संपत्तियाँ",
+    "statsLocations": "स्थान",
+    "statsCategories": "श्रेणियाँ",
+    "listingSingular": "प्रॉपर्टी",
+    "listingPlural": "प्रॉपर्टीज"
   },
   "categories": {
-    "flatsApartments": "फ्लैट्स व अपार्टमेंट्स",
-    "villasBungalows": "विला व बंगले",
-    "residential": "आवासीय संपत्तियाँ",
+    "flatsApartments": "आवासीय अपार्टमेंट्स",
+    "villasBungalows": "लक्ज़री विला",
+    "residential": "स्वतंत्र घर व बंगले",
     "commercial": "व्यावसायिक संपत्तियाँ",
     "agriculturalLand": "कृषि भूमि",
-    "naPlots": "एनए प्लॉट्स",
+    "naPlots": "आवासीय प्लॉट्स",
     "farmhousePlots": "फार्महाउस प्लॉट्स",
     "farmhouses": "फार्महाउस"
   },

@@ -116,8 +116,8 @@ export function SiteHeader({ locale, dict, settings }: SiteHeaderProps) {
                 href={item.href}
                 className={`text-sm font-medium transition-colors relative py-1.5 ${
                   active
-                    ? "text-navy-primary font-semibold after:content-[''] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-luxury-gold"
-                    : "text-navy-primary/85 hover:text-luxury-gold"
+                    ? "text-navy-primary font-semibold after:content-[''] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-luxury-gold after:scale-x-100 after:transition-transform after:duration-300"
+                    : "text-navy-primary/85 hover:text-luxury-gold after:content-[''] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-luxury-gold after:scale-x-0 hover:after:scale-x-100 after:origin-left after:transition-transform after:duration-300"
                 }`}
               >
                 {item.label}
@@ -129,7 +129,7 @@ export function SiteHeader({ locale, dict, settings }: SiteHeaderProps) {
         <div className="flex items-center gap-3">
           <Link
             href={`/${locale}/contact-us#enquiry-form`}
-            className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-md bg-navy-primary text-white text-sm font-semibold hover:bg-navy-hover border border-navy-primary hover:border-luxury-gold transition-colors shadow-xs"
+            className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-md bg-navy-primary text-white text-sm font-semibold hover:bg-navy-hover hover:-translate-y-0.5 border border-navy-primary hover:border-luxury-gold transition-all duration-300 shadow-xs hover:shadow-md"
           >
             {dict.nav.enquireNow}
           </Link>
@@ -147,8 +147,15 @@ export function SiteHeader({ locale, dict, settings }: SiteHeaderProps) {
       </div>
 
       {/* Responsive Mobile Navigation Drawer */}
-      {mobileOpen && (
-        <div className="lg:hidden border-t border-border-subtle bg-white px-4 py-4 space-y-1 shadow-md">
+      <div
+        className={`lg:hidden overflow-hidden transition-all duration-300 ease-out bg-white ${
+          mobileOpen
+            ? "max-h-[480px] opacity-100 border-t border-border-subtle shadow-md"
+            : "max-h-0 opacity-0 pointer-events-none"
+        }`}
+        aria-hidden={!mobileOpen}
+      >
+        <div className="px-4 py-4 space-y-1">
           {navItems.map((item) => {
             const active = isActive(item.href, item.exact);
             return (
@@ -170,7 +177,7 @@ export function SiteHeader({ locale, dict, settings }: SiteHeaderProps) {
             {phone && (
               <a
                 href={`tel:${phone.replace(/\s+/g, "")}`}
-                className="flex items-center justify-center gap-2 px-4 py-2.5 rounded-md border border-navy-primary text-navy-primary text-sm font-semibold"
+                className="flex items-center justify-center gap-2 px-4 py-2.5 rounded-md border border-navy-primary text-navy-primary text-sm font-semibold hover:bg-surface-grey transition-colors"
               >
                 <Phone className="w-4 h-4 text-luxury-gold" />
                 <span>{phone}</span>
@@ -185,7 +192,7 @@ export function SiteHeader({ locale, dict, settings }: SiteHeaderProps) {
             </Link>
           </div>
         </div>
-      )}
+      </div>
     </header>
   );
 }

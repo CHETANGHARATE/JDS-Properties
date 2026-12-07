@@ -31,9 +31,10 @@ export function PropertyGallery({ images, title }: PropertyGalleryProps) {
       <div className="aspect-[16/10] w-full rounded-lg overflow-hidden border border-border-subtle bg-surface-grey">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
+          key={current.url}
           src={current.url}
           alt={current.alt_text || title}
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover transition-opacity duration-300"
         />
       </div>
 

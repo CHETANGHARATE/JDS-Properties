@@ -63,15 +63,20 @@
     "ctaHeadline": "चला, तुमच्यासाठी योग्य मालमत्ता शोधूया!",
     "ctaSubtext": "नोंदणीशिवाय तुमची गरज आमच्या टीमला कळवा आणि योग्य मालमत्ता पर्याय मिळवा.",
     "contactTitle": "जेडीएस प्रॉपर्टीजशी संपर्क साधा",
-    "contactSubtitle": "साइट व्हिजिट, खरेदी, विक्री किंवा मार्गदर्शनासाठी आमच्या टीमशी संपर्क साधा."
+    "contactSubtitle": "साइट व्हिजिट, खरेदी, विक्री किंवा मार्गदर्शनासाठी आमच्या टीमशी संपर्क साधा.",
+    "statsListings": "सक्रिय मालमत्ता",
+    "statsLocations": "ठिकाणे",
+    "statsCategories": "प्रकार",
+    "listingSingular": "मालमत्ता",
+    "listingPlural": "मालमत्ता"
   },
   "categories": {
-    "flatsApartments": "फ्लॅट्स व अपार्टमेंट्स",
-    "villasBungalows": "व्हिला व बंगले",
-    "residential": "निवासी मालमत्ता",
+    "flatsApartments": "निवासी अपार्टमेंट्स",
+    "villasBungalows": "लक्झरी व्हिला",
+    "residential": "स्वतंत्र घरे व बंगले",
     "commercial": "व्यावसायिक मालमत्ता",
     "agriculturalLand": "शेतजमीन",
-    "naPlots": "एन.ए. प्लॉट्स",
+    "naPlots": "निवासी प्लॉट्स",
     "farmhousePlots": "फार्महाऊस प्लॉट्स",
     "farmhouses": "फार्महाऊस"
   },
