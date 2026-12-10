@@ -68,7 +68,7 @@ export function PropertyCard({ property, locale, dict }: PropertyCardProps) {
             {property.price_formatted}
           </div>
           <Link href={`/${locale}/property/${property.slug}`} className="block">
-            <h3 className="font-serif text-xl font-bold text-navy-primary group-hover:text-navy-hover line-clamp-2 leading-snug transition-colors">
+            <h3 className="font-sans text-xl font-bold text-navy-primary group-hover:text-navy-hover line-clamp-2 leading-snug transition-colors">
               {property.title}
             </h3>
           </Link>

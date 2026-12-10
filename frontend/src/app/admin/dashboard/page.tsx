@@ -86,7 +86,7 @@ export default function AdminDashboardPage() {
           {/* Monthly Enquiry Chart + Category & Source Breakdowns */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
             <div className="lg:col-span-6 bg-white rounded-lg border border-border-subtle p-5 space-y-4">
-              <h2 className="font-serif text-lg font-bold text-navy-primary">
+              <h2 className="font-sans text-lg font-bold text-navy-primary">
                 Monthly Enquiry Trend (Last 6 Months)
               </h2>
               <div className="h-52 flex items-end gap-3 pt-4 border-b border-border-subtle pb-2">
@@ -109,7 +109,7 @@ export default function AdminDashboardPage() {
             </div>
 
             <div className="lg:col-span-3 bg-white rounded-lg border border-border-subtle p-5 space-y-3">
-              <h2 className="font-serif text-lg font-bold text-navy-primary">
+              <h2 className="font-sans text-lg font-bold text-navy-primary">
                 By Property Category
               </h2>
               <div className="space-y-2.5 max-h-56 overflow-y-auto pr-1">
@@ -125,7 +125,7 @@ export default function AdminDashboardPage() {
             </div>
 
             <div className="lg:col-span-3 bg-white rounded-lg border border-border-subtle p-5 space-y-3">
-              <h2 className="font-serif text-lg font-bold text-navy-primary">
+              <h2 className="font-sans text-lg font-bold text-navy-primary">
                 Enquiry Sources
               </h2>
               <div className="space-y-2.5 max-h-56 overflow-y-auto pr-1">
@@ -149,7 +149,7 @@ export default function AdminDashboardPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
             <div className="lg:col-span-7 bg-white rounded-lg border border-border-subtle p-5 space-y-4">
               <div className="flex items-center justify-between">
-                <h2 className="font-serif text-lg font-bold text-navy-primary">
+                <h2 className="font-sans text-lg font-bold text-navy-primary">
                   Recent Enquiries
                 </h2>
                 <Link href="/admin/enquiries" className="text-xs font-semibold text-navy-primary hover:text-luxury-gold-hover">
@@ -195,7 +195,7 @@ export default function AdminDashboardPage() {
 
             <div className="lg:col-span-5 space-y-6">
               <div className="bg-white rounded-lg border border-border-subtle p-5 space-y-3">
-                <h2 className="font-serif text-lg font-bold text-navy-primary">
+                <h2 className="font-sans text-lg font-bold text-navy-primary">
                   Follow-Up Reminders
                 </h2>
                 {data.followup_reminders.length > 0 ? (
@@ -223,7 +223,7 @@ export default function AdminDashboardPage() {
 
               <div className="bg-white rounded-lg border border-border-subtle p-5 space-y-3">
                 <div className="flex items-center justify-between">
-                  <h2 className="font-serif text-lg font-bold text-navy-primary">
+                  <h2 className="font-sans text-lg font-bold text-navy-primary">
                     Latest Properties
                   </h2>
                   <Link href="/admin/properties" className="text-xs font-semibold text-navy-primary hover:text-luxury-gold-hover">

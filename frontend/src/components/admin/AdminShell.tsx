@@ -67,7 +67,7 @@ export function AdminShell({ title, children }: AdminShellProps) {
             />
           </div>
           <div className="min-w-0">
-            <div className="font-serif text-lg font-bold text-white tracking-tight truncate">
+            <div className="font-sans text-lg font-bold text-white tracking-tight truncate">
               JDS Properties
             </div>
             <div className="text-[10px] uppercase tracking-widest text-luxury-gold font-semibold">
@@ -162,7 +162,7 @@ export function AdminShell({ title, children }: AdminShellProps) {
             >
               <Menu className="w-5 h-5" />
             </button>
-            <h1 className="font-serif text-xl sm:text-2xl font-bold text-navy-primary truncate">
+            <h1 className="font-sans text-xl sm:text-2xl font-bold text-navy-primary truncate">
               {title}
             </h1>
           </div>

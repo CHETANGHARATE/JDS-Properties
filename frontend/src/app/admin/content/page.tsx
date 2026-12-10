@@ -123,7 +123,7 @@ export default function AdminContentPage() {
           className="lg:col-span-9 bg-white rounded-lg border border-border-subtle p-6 space-y-4"
         >
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border-subtle pb-3">
-            <h2 className="font-serif text-xl font-bold text-navy-primary capitalize">
+            <h2 className="font-sans text-xl font-bold text-navy-primary capitalize">
               Edit {selectedKey.replace(/_/g, " ")}
             </h2>
             <div className="inline-flex rounded-md border border-border-subtle overflow-hidden text-xs font-semibold">

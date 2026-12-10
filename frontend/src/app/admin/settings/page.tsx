@@ -260,7 +260,7 @@ export default function AdminSettingsPage() {
               className="bg-white rounded-lg border border-border-subtle p-6 space-y-4"
             >
               <div className="flex items-center justify-between border-b border-border-subtle pb-3">
-                <h2 className="font-serif text-lg font-bold text-navy-primary">
+                <h2 className="font-sans text-lg font-bold text-navy-primary">
                   SMTP Configuration (Password Encrypted at Rest)
                 </h2>
                 <label className="inline-flex items-center gap-2 text-xs font-semibold cursor-pointer">

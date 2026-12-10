@@ -24,20 +24,30 @@
   --color-ink-dark: var(--jds-text-dark);
   --color-ink-muted: var(--jds-text-muted);
   --color-border-subtle: var(--jds-border);
-  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
-  --font-serif: "Cormorant Garamond", "Noto Sans Devanagari", Georgia, serif;
+  --font-sans: var(--font-plus-jakarta), "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-plus-jakarta), "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--jds-white);
+    color: var(--jds-text-dark);
+    font-family: var(--font-sans);
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font-family: inherit;
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
   }
-}
-
-body {
-  background-color: var(--jds-white);
-  color: var(--jds-text-dark);
-  font-family: var(--font-sans);
 }
 
 @keyframes jdsKenBurns {

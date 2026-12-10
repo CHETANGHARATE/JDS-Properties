@@ -303,7 +303,7 @@ export default function AdminPropertiesPage() {
       {deleteTarget && (
         <div className="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
           <div className="bg-white rounded-lg max-w-sm w-full p-6 space-y-4">
-            <h3 className="font-serif text-lg font-bold text-navy-primary">
+            <h3 className="font-sans text-lg font-bold text-navy-primary">
               Delete {deleteTarget.property_code}?
             </h3>
             <p className="text-xs text-ink-muted">

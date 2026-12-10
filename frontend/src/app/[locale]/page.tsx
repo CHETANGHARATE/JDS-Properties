@@ -154,13 +154,13 @@ export default async function HomePage({
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-16 lg:pt-24 lg:pb-20 space-y-10">
           <div className="max-w-3xl space-y-5">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-luxury-gold/60 bg-navy-primary/90 text-xs font-medium text-luxury-gold tracking-wide backdrop-blur-xs">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-luxury-gold/70 bg-navy-secondary/85 text-xs font-medium text-luxury-gold tracking-wide backdrop-blur-xs shadow-xs">
               <span>{dict.hero.badge}</span>
             </div>
-            <h1 className="font-serif text-3xl sm:text-5xl font-bold leading-tight tracking-tight text-white drop-shadow-xs">
+            <h1 className="font-sans text-3xl sm:text-5xl font-bold leading-tight tracking-tight text-white drop-shadow-[0_2px_10px_rgba(7,29,54,0.65)]">
               {heroHeadline}
             </h1>
-            <p className="text-base sm:text-lg text-white/90 leading-relaxed max-w-2xl">
+            <p className="text-base sm:text-lg text-white/95 leading-relaxed max-w-2xl drop-shadow-[0_1px_6px_rgba(7,29,54,0.65)]">
               {heroSubtext}
             </p>
             <div className="flex flex-wrap items-center gap-3 pt-1">
@@ -173,7 +173,7 @@ export default async function HomePage({
               </Link>
               <a
                 href="#home-contact"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-white/10 border border-white/40 hover:border-luxury-gold hover:bg-white/15 text-white font-semibold text-sm transition-all duration-300"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-navy-secondary/65 border border-white/50 hover:border-luxury-gold hover:bg-navy-secondary/80 text-white font-semibold text-sm backdrop-blur-xs transition-all duration-300"
               >
                 <span>{dict.hero.ctaSecondary}</span>
               </a>
@@ -195,7 +195,7 @@ export default async function HomePage({
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div>
               <div className="h-0.5 w-12 bg-luxury-gold mb-3" />
-              <h2 className="font-serif text-3xl font-bold text-navy-primary">
+              <h2 className="font-sans text-3xl font-bold text-navy-primary">
                 {dict.home.featuredTitle}
               </h2>
               <p className="text-sm text-ink-muted mt-1">{dict.home.featuredSubtitle}</p>
@@ -229,7 +229,7 @@ export default async function HomePage({
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div>
               <div className="h-0.5 w-12 bg-luxury-gold mb-3" />
-              <h2 className="font-serif text-3xl font-bold text-navy-primary">
+              <h2 className="font-sans text-3xl font-bold text-navy-primary">
                 {dict.home.latestTitle}
               </h2>
               <p className="text-sm text-ink-muted mt-1">{dict.home.latestSubtitle}</p>
@@ -262,7 +262,7 @@ export default async function HomePage({
         <RevealOnScroll className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="text-center max-w-2xl mx-auto">
             <div className="h-0.5 w-12 bg-luxury-gold mx-auto mb-3" />
-            <h2 className="font-serif text-3xl font-bold text-navy-primary">
+            <h2 className="font-sans text-3xl font-bold text-navy-primary">
               {dict.home.categoriesTitle}
             </h2>
             <p className="text-sm text-ink-muted mt-1">{dict.home.categoriesSubtitle}</p>
@@ -297,7 +297,7 @@ export default async function HomePage({
 
                 <div className="absolute inset-x-0 bottom-0 p-5 flex items-end justify-between gap-3">
                   <div className="space-y-1">
-                    <h3 className="font-serif text-xl sm:text-2xl font-bold text-white group-hover:text-luxury-gold transition-colors">
+                    <h3 className="font-sans text-xl sm:text-2xl font-bold text-white group-hover:text-luxury-gold transition-colors">
                       {cat.label}
                     </h3>
                     <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-white/80 group-hover:text-luxury-gold transition-colors">
@@ -318,7 +318,7 @@ export default async function HomePage({
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
             <div className="max-w-2xl">
               <div className="h-0.5 w-12 bg-luxury-gold mb-3" />
-              <h2 className="font-serif text-3xl font-bold text-white">
+              <h2 className="font-sans text-3xl font-bold text-white">
                 {dict.home.whyTitle}
               </h2>
               <p className="text-sm text-white/75 mt-1">{dict.home.whySubtitle}</p>
@@ -327,7 +327,7 @@ export default async function HomePage({
             {totalListings > 0 && (
               <div className="grid grid-cols-3 gap-4 sm:gap-6 bg-navy-secondary/80 border border-luxury-gold/30 rounded-lg px-5 py-4 shrink-0">
                 <div>
-                  <div className="font-serif text-2xl sm:text-3xl font-bold text-luxury-gold">
+                  <div className="font-sans text-2xl sm:text-3xl font-bold text-luxury-gold">
                     <AnimatedCounter target={totalListings} />
                   </div>
                   <div className="text-[11px] uppercase tracking-wider text-white/75 mt-0.5">
@@ -335,7 +335,7 @@ export default async function HomePage({
                   </div>
                 </div>
                 <div className="border-l border-white/15 pl-4">
-                  <div className="font-serif text-2xl sm:text-3xl font-bold text-luxury-gold">
+                  <div className="font-sans text-2xl sm:text-3xl font-bold text-luxury-gold">
                     <AnimatedCounter target={activeLocationsCount} />
                   </div>
                   <div className="text-[11px] uppercase tracking-wider text-white/75 mt-0.5">
@@ -343,7 +343,7 @@ export default async function HomePage({
                   </div>
                 </div>
                 <div className="border-l border-white/15 pl-4">
-                  <div className="font-serif text-2xl sm:text-3xl font-bold text-luxury-gold">
+                  <div className="font-sans text-2xl sm:text-3xl font-bold text-luxury-gold">
                     <AnimatedCounter target={activeCategoriesCount} />
                   </div>
                   <div className="text-[11px] uppercase tracking-wider text-white/75 mt-0.5">
@@ -363,7 +363,7 @@ export default async function HomePage({
                   className="p-6 rounded-lg bg-navy-secondary/70 border border-white/10 hover:border-luxury-gold/40 transition-colors space-y-3"
                 >
                   <Icon className="w-6 h-6 text-luxury-gold" />
-                  <h3 className="font-serif text-xl font-bold text-white">{item.title}</h3>
+                  <h3 className="font-sans text-xl font-bold text-white">{item.title}</h3>
                   <p className="text-sm text-white/75 leading-relaxed">{item.desc}</p>
                 </div>
               );
@@ -388,7 +388,7 @@ export default async function HomePage({
 
           <div className="space-y-5">
             <div className="h-0.5 w-12 bg-luxury-gold" />
-            <h2 className="font-serif text-3xl font-bold text-navy-primary">
+            <h2 className="font-sans text-3xl font-bold text-navy-primary">
               {aboutHeading}
             </h2>
             <p className="text-sm sm:text-base text-ink-dark leading-relaxed">
@@ -413,7 +413,7 @@ export default async function HomePage({
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <RevealOnScroll className="text-center max-w-2xl mx-auto">
             <div className="h-0.5 w-12 bg-luxury-gold mx-auto mb-3" />
-            <h2 className="font-serif text-3xl font-bold text-navy-primary">
+            <h2 className="font-sans text-3xl font-bold text-navy-primary">
               {dict.home.servicesTitle}
             </h2>
             <p className="text-sm text-ink-muted mt-1">{dict.home.servicesSubtitle}</p>
@@ -428,7 +428,7 @@ export default async function HomePage({
         <RevealOnScroll className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-5 space-y-6">
             <div className="h-0.5 w-12 bg-luxury-gold" />
-            <h2 className="font-serif text-3xl font-bold text-navy-primary">
+            <h2 className="font-sans text-3xl font-bold text-navy-primary">
               {ctaHeadline}
             </h2>
             <p className="text-sm sm:text-base text-ink-muted leading-relaxed">
@@ -436,7 +436,7 @@ export default async function HomePage({
             </p>
 
             <div className="p-6 rounded-lg bg-surface-grey border border-border-subtle space-y-4">
-              <h3 className="font-serif text-xl font-bold text-navy-primary">
+              <h3 className="font-sans text-xl font-bold text-navy-primary">
                 {dict.home.contactTitle}
               </h3>
               <p className="text-xs text-ink-muted">{dict.home.contactSubtitle}</p>

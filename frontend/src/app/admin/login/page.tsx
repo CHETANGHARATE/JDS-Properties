@@ -49,7 +49,7 @@ export default function AdminLoginPage() {
             height={72}
             className="w-18 h-18 object-contain mx-auto"
           />
-          <h1 className="font-serif text-2xl font-bold text-navy-primary">
+          <h1 className="font-sans text-2xl font-bold text-navy-primary">
             JDS Properties — Admin CRM
           </h1>
           <p className="text-xs text-ink-muted">

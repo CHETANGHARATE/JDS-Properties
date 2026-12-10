@@ -47,7 +47,7 @@ export default async function SellPropertyPage({
 
       <section className="bg-navy-primary text-white py-12 border-b-4 border-luxury-gold">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-2">
-          <h1 className="font-serif text-3xl sm:text-4xl font-bold">{dict.forms.sellHeadline}</h1>
+          <h1 className="font-sans text-3xl sm:text-4xl font-bold">{dict.forms.sellHeadline}</h1>
           <p className="text-sm text-white/80 max-w-2xl">{dict.forms.sellSubtext}</p>
         </div>
       </section>
@@ -66,7 +66,7 @@ export default async function SellPropertyPage({
               <div className="w-11 h-11 rounded-md bg-navy-primary flex items-center justify-center">
                 <ShieldCheck className="w-5 h-5 text-luxury-gold" />
               </div>
-              <h2 className="font-serif text-2xl font-bold text-navy-primary">
+              <h2 className="font-sans text-2xl font-bold text-navy-primary">
                 {dict.services.s2Title}
               </h2>
               <p className="text-sm text-ink-muted leading-relaxed">{dict.services.s2Desc}</p>

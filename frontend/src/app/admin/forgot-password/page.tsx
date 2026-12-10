@@ -44,7 +44,7 @@ export default function AdminForgotPasswordPage() {
             height={64}
             className="w-16 h-16 object-contain mx-auto"
           />
-          <h1 className="font-serif text-2xl font-bold text-navy-primary">Reset Password</h1>
+          <h1 className="font-sans text-2xl font-bold text-navy-primary">Reset Password</h1>
           <p className="text-xs text-ink-muted">
             Enter your admin email address to receive a password reset link.
           </p>

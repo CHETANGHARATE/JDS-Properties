@@ -176,7 +176,7 @@ export default async function PropertyDetailsPage({
                 </span>
               )}
             </div>
-            <h1 className="font-serif text-2xl sm:text-3xl font-bold text-navy-primary">
+            <h1 className="font-sans text-2xl sm:text-3xl font-bold text-navy-primary">
               {property.title}
             </h1>
             {locationParts && (
@@ -213,7 +213,7 @@ export default async function PropertyDetailsPage({
             {/* Description */}
             {property.description && (
               <div className="bg-white rounded-lg border border-border-subtle p-6 space-y-3">
-                <h2 className="font-serif text-2xl font-bold text-navy-primary">
+                <h2 className="font-sans text-2xl font-bold text-navy-primary">
                   {dict.property.description}
                 </h2>
                 <p className="text-sm sm:text-base text-ink-dark leading-relaxed whitespace-pre-line">
@@ -225,7 +225,7 @@ export default async function PropertyDetailsPage({
             {/* Specifications */}
             {specRows.length > 0 && (
               <div className="bg-white rounded-lg border border-border-subtle p-6 space-y-4">
-                <h2 className="font-serif text-2xl font-bold text-navy-primary">
+                <h2 className="font-sans text-2xl font-bold text-navy-primary">
                   {dict.property.specifications}
                 </h2>
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
@@ -247,7 +247,7 @@ export default async function PropertyDetailsPage({
             {/* Land Information (when applicable) */}
             {landRows.length > 0 && (
               <div className="bg-white rounded-lg border border-border-subtle p-6 space-y-4">
-                <h2 className="font-serif text-2xl font-bold text-navy-primary">
+                <h2 className="font-sans text-2xl font-bold text-navy-primary">
                   {dict.property.landInfo}
                 </h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -269,7 +269,7 @@ export default async function PropertyDetailsPage({
             {/* Amenities */}
             {property.amenities.length > 0 && (
               <div className="bg-white rounded-lg border border-border-subtle p-6 space-y-4">
-                <h2 className="font-serif text-2xl font-bold text-navy-primary">
+                <h2 className="font-sans text-2xl font-bold text-navy-primary">
                   {dict.property.amenities}
                 </h2>
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
@@ -289,7 +289,7 @@ export default async function PropertyDetailsPage({
             {/* Map Location (when available) */}
             {(property.google_maps_url || (property.latitude && property.longitude)) && (
               <div className="bg-white rounded-lg border border-border-subtle p-6 space-y-3">
-                <h2 className="font-serif text-2xl font-bold text-navy-primary">
+                <h2 className="font-sans text-2xl font-bold text-navy-primary">
                   {dict.property.locationMap}
                 </h2>
                 {locationParts && <p className="text-sm text-ink-muted">{locationParts}</p>}
@@ -328,7 +328,7 @@ export default async function PropertyDetailsPage({
           <section className="pt-8 space-y-6">
             <div>
               <div className="h-0.5 w-12 bg-luxury-gold mb-2" />
-              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-navy-primary">
+              <h2 className="font-sans text-2xl sm:text-3xl font-bold text-navy-primary">
                 {dict.property.similar}
               </h2>
             </div>

@@ -60,7 +60,7 @@ export function ContactForm({ locale, dict }: { locale: Locale; dict: Dictionary
     return (
       <div className="rounded-lg border border-luxury-gold bg-surface-grey/60 p-6 text-center space-y-3">
         <CheckCircle2 className="w-10 h-10 text-emerald-600 mx-auto" />
-        <h4 className="font-serif text-xl font-bold text-navy-primary">
+        <h4 className="font-sans text-xl font-bold text-navy-primary">
           {dict.forms.successTitle}
         </h4>
         <p className="text-sm text-ink-muted">

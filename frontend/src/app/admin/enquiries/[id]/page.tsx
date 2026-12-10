@@ -155,7 +155,7 @@ export default function AdminEnquiryDetailPage() {
                     <div className="text-xs font-bold text-luxury-gold-hover">
                       {enquiry.reference_number}
                     </div>
-                    <h2 className="font-serif text-2xl font-bold text-navy-primary">
+                    <h2 className="font-sans text-2xl font-bold text-navy-primary">
                       {enquiry.full_name}
                     </h2>
                     <div className="text-xs text-ink-muted mt-1">
@@ -258,7 +258,7 @@ export default function AdminEnquiryDetailPage() {
 
               {/* Internal Notes */}
               <div className="bg-white rounded-lg border border-border-subtle p-6 space-y-4">
-                <h3 className="font-serif text-lg font-bold text-navy-primary">
+                <h3 className="font-sans text-lg font-bold text-navy-primary">
                   Internal Team Notes (Private)
                 </h3>
 
@@ -307,7 +307,7 @@ export default function AdminEnquiryDetailPage() {
                   onSubmit={handleUpdateStatus}
                   className="bg-white rounded-lg border border-border-subtle p-6 space-y-4"
                 >
-                  <h3 className="font-serif text-lg font-bold text-navy-primary">
+                  <h3 className="font-sans text-lg font-bold text-navy-primary">
                     Update Status & Follow-Up
                   </h3>
                   <div>
@@ -363,7 +363,7 @@ export default function AdminEnquiryDetailPage() {
                   onSubmit={handleAssign}
                   className="bg-white rounded-lg border border-border-subtle p-6 space-y-4"
                 >
-                  <h3 className="font-serif text-lg font-bold text-navy-primary">
+                  <h3 className="font-sans text-lg font-bold text-navy-primary">
                     Assign Team Member
                   </h3>
                   <select
@@ -397,7 +397,7 @@ export default function AdminEnquiryDetailPage() {
 
               {/* History Timeline */}
               <div className="bg-white rounded-lg border border-border-subtle p-6 space-y-3">
-                <h3 className="font-serif text-lg font-bold text-navy-primary">
+                <h3 className="font-sans text-lg font-bold text-navy-primary">
                   Status & Assignment History
                 </h3>
                 <div className="space-y-2.5 text-xs">

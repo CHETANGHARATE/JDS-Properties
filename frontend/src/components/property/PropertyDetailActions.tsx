@@ -114,7 +114,7 @@ export function PropertyDetailActions({
         className="bg-white rounded-lg border border-border-subtle p-5 shadow-xs space-y-4"
       >
         <div className="border-b border-border-subtle pb-3">
-          <h3 className="font-serif text-xl font-bold text-navy-primary">
+          <h3 className="font-sans text-xl font-bold text-navy-primary">
             {selectedType === "site_visit_request"
               ? dict.property.scheduleVisit
               : dict.property.sendEnquiry}

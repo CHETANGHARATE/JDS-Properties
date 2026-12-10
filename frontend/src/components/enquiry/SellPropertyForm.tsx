@@ -81,7 +81,7 @@ export function SellPropertyForm({ locale, dict, categories }: SellPropertyFormP
     return (
       <div className="rounded-lg border border-luxury-gold bg-surface-grey/60 p-8 text-center space-y-3">
         <CheckCircle2 className="w-12 h-12 text-emerald-600 mx-auto" />
-        <h3 className="font-serif text-2xl font-bold text-navy-primary">
+        <h3 className="font-sans text-2xl font-bold text-navy-primary">
           {dict.forms.successTitle}
         </h3>
         <p className="text-sm text-ink-muted">

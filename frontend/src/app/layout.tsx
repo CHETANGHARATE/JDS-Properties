@@ -1,15 +1,18 @@
 import type { Metadata } from "next";
-import "@fontsource/cormorant-garamond/600.css";
-import "@fontsource/cormorant-garamond/700.css";
-import "@fontsource/plus-jakarta-sans/400.css";
-import "@fontsource/plus-jakarta-sans/500.css";
-import "@fontsource/plus-jakarta-sans/600.css";
-import "@fontsource/plus-jakarta-sans/700.css";
+import localFont from "next/font/local";
 import "@fontsource/noto-sans-devanagari/400.css";
 import "@fontsource/noto-sans-devanagari/500.css";
 import "@fontsource/noto-sans-devanagari/600.css";
 import "@fontsource/noto-sans-devanagari/700.css";
 import "./globals.css";
+
+const plusJakartaSans = localFont({
+  src: "./fonts/PlusJakartaSans-VariableFont_wght.ttf",
+  variable: "--font-plus-jakarta",
+  weight: "200 800",
+  style: "normal",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: "JDS Properties | Building Trust, Creating Opportunities",
@@ -23,8 +26,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="h-full antialiased">
-      <body className="min-h-full flex flex-col bg-surface-white text-ink-dark">
+    <html lang="en" className={`${plusJakartaSans.variable} h-full antialiased`}>
+      <body className={`${plusJakartaSans.className} min-h-full flex flex-col bg-surface-white text-ink-dark font-sans`}>
         {children}
       </body>
     </html>

@@ -70,7 +70,7 @@ export default function AdminLocationsPage() {
           onSubmit={handleCreate}
           className="lg:col-span-4 bg-white rounded-lg border border-border-subtle p-5 space-y-3.5"
         >
-          <h2 className="font-serif text-lg font-bold text-navy-primary">Add Location</h2>
+          <h2 className="font-sans text-lg font-bold text-navy-primary">Add Location</h2>
           {error && <div className="p-2.5 rounded bg-red-50 text-xs text-red-700">{error}</div>}
           <div>
             <label className="block text-xs font-semibold mb-1">Display Name *</label>

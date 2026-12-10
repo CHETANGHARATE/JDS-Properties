@@ -13,8 +13,8 @@ export default function LocaleNotFoundPage() {
           height={64}
           className="w-16 h-16 object-contain mx-auto"
         />
-        <div className="text-4xl font-serif font-bold text-luxury-gold">404</div>
-        <h1 className="font-serif text-2xl font-bold text-navy-primary">Page Not Found</h1>
+        <div className="text-4xl font-sans font-bold text-luxury-gold">404</div>
+        <h1 className="font-sans text-2xl font-bold text-navy-primary">Page Not Found</h1>
         <p className="text-sm text-ink-muted">
           The page or property listing you are looking for may have moved or is no longer available.
         </p>

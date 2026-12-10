@@ -63,7 +63,7 @@ export default async function AboutUsPage({
             </Link>{" "}
             / <span className="text-luxury-gold">{dict.about.pageTitle}</span>
           </div>
-          <h1 className="font-serif text-3xl sm:text-4xl font-bold">{dict.about.pageTitle}</h1>
+          <h1 className="font-sans text-3xl sm:text-4xl font-bold">{dict.about.pageTitle}</h1>
           <p className="text-sm sm:text-base text-luxury-gold font-medium">{introTitle}</p>
         </div>
       </section>
@@ -81,7 +81,7 @@ export default async function AboutUsPage({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center pt-2">
             <div className="lg:col-span-6 space-y-5">
               <div className="h-0.5 w-12 bg-luxury-gold" />
-              <h2 className="font-serif text-3xl font-bold text-navy-primary">{introTitle}</h2>
+              <h2 className="font-sans text-3xl font-bold text-navy-primary">{introTitle}</h2>
               <p className="text-sm sm:text-base text-ink-dark leading-relaxed">
                 {introBody}
               </p>
@@ -121,7 +121,7 @@ export default async function AboutUsPage({
             <div className="w-11 h-11 rounded-md bg-navy-primary flex items-center justify-center">
               <Compass className="w-5 h-5 text-luxury-gold" />
             </div>
-            <h2 className="font-serif text-2xl font-bold text-navy-primary">
+            <h2 className="font-sans text-2xl font-bold text-navy-primary">
               {dict.about.visionTitle}
             </h2>
             <p className="text-sm sm:text-base text-ink-dark leading-relaxed">{visionText}</p>
@@ -131,7 +131,7 @@ export default async function AboutUsPage({
             <div className="w-11 h-11 rounded-md bg-navy-primary flex items-center justify-center">
               <Target className="w-5 h-5 text-luxury-gold" />
             </div>
-            <h2 className="font-serif text-2xl font-bold text-navy-primary">
+            <h2 className="font-sans text-2xl font-bold text-navy-primary">
               {dict.about.missionTitle}
             </h2>
             <ul className="space-y-2.5">
@@ -151,7 +151,7 @@ export default async function AboutUsPage({
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-10">
           <div className="space-y-5">
             <div className="h-0.5 w-12 bg-luxury-gold" />
-            <h2 className="font-serif text-2xl font-bold text-navy-primary">
+            <h2 className="font-sans text-2xl font-bold text-navy-primary">
               {dict.about.valuesTitle}
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -169,7 +169,7 @@ export default async function AboutUsPage({
 
           <div className="space-y-5">
             <div className="h-0.5 w-12 bg-luxury-gold" />
-            <h2 className="font-serif text-2xl font-bold text-navy-primary">
+            <h2 className="font-sans text-2xl font-bold text-navy-primary">
               {dict.home.whyTitle}
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">

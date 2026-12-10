@@ -52,7 +52,7 @@ function ResetPasswordForm() {
           height={64}
           className="w-16 h-16 object-contain mx-auto"
         />
-        <h1 className="font-serif text-2xl font-bold text-navy-primary">Set New Password</h1>
+        <h1 className="font-sans text-2xl font-bold text-navy-primary">Set New Password</h1>
       </div>
 
       {successMsg ? (

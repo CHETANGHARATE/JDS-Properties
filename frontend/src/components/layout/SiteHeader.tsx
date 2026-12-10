@@ -98,7 +98,7 @@ export function SiteHeader({ locale, dict, settings }: SiteHeaderProps) {
             className="h-13 w-13 sm:h-14 sm:w-14 object-contain shrink-0"
           />
           <div className="leading-tight hidden sm:block">
-            <div className="font-serif text-xl font-bold text-navy-primary tracking-tight group-hover:text-navy-hover transition-colors">
+            <div className="font-sans text-xl font-bold text-navy-primary tracking-tight group-hover:text-navy-hover transition-colors">
               {companyName}
             </div>
             <div className="text-[11px] uppercase tracking-[0.14em] text-ink-muted">

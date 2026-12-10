@@ -50,7 +50,7 @@ export default async function PrivacyPolicyPage({
 
       <section className="bg-navy-primary text-white py-12 border-b-4 border-luxury-gold">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="font-serif text-3xl sm:text-4xl font-bold">
+          <h1 className="font-sans text-3xl sm:text-4xl font-bold">
             {pageData?.title || dict.footer.privacy}
           </h1>
         </div>

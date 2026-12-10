@@ -62,7 +62,7 @@ export default async function RentPropertyPage({
 
       <section className="bg-navy-primary text-white py-12 border-b-4 border-luxury-gold">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-2">
-          <h1 className="font-serif text-3xl sm:text-4xl font-bold">{dict.nav.rent}</h1>
+          <h1 className="font-sans text-3xl sm:text-4xl font-bold">{dict.nav.rent}</h1>
           <p className="text-sm text-white/80">{dict.services.s3Desc}</p>
         </div>
       </section>

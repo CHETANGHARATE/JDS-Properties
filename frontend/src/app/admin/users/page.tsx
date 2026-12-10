@@ -111,7 +111,7 @@ export default function AdminUsersPage() {
             onSubmit={handleCreate}
             className="lg:col-span-4 bg-white rounded-lg border border-border-subtle p-5 space-y-3.5"
           >
-            <h2 className="font-serif text-lg font-bold text-navy-primary">Add Team Member</h2>
+            <h2 className="font-sans text-lg font-bold text-navy-primary">Add Team Member</h2>
             <div>
               <label className="block text-xs font-semibold mb-1">Full Name *</label>
               <input
@@ -238,7 +238,7 @@ export default function AdminUsersPage() {
 
         {/* Role Permissions Overview */}
         <div className="bg-white rounded-lg border border-border-subtle p-6 space-y-4">
-          <h2 className="font-serif text-lg font-bold text-navy-primary">
+          <h2 className="font-sans text-lg font-bold text-navy-primary">
             System Roles & Permissions
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">

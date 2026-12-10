@@ -114,7 +114,7 @@ export function AnimatedServicesGrid({ items }: AnimatedServicesGridProps) {
                 aria-hidden="true"
               />
             </div>
-            <h3 className="font-serif text-xl font-bold text-navy-primary group-hover:text-navy-hover transition-colors">
+            <h3 className="font-sans text-xl font-bold text-navy-primary group-hover:text-navy-hover transition-colors">
               {srv.title}
             </h3>
             <p className="text-sm text-ink-muted leading-relaxed">{srv.desc}</p>

@@ -488,7 +488,7 @@ export function PropertyListingExplorer({
       {/* Empty State */}
       {!loading && !error && result.data.length === 0 && (
         <div className="rounded-lg border border-border-subtle bg-surface-grey/50 p-12 text-center space-y-3">
-          <h3 className="font-serif text-2xl font-bold text-navy-primary">
+          <h3 className="font-sans text-2xl font-bold text-navy-primary">
             {dict.property.noResults}
           </h3>
           <p className="text-sm text-ink-muted max-w-md mx-auto">{dict.property.noResultsHint}</p>

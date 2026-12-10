@@ -364,7 +364,7 @@ export function PropertyEditorForm({ existingProperty }: PropertyEditorFormProps
       {/* Basic Info */}
       <div className="bg-white rounded-lg border border-border-subtle p-6 space-y-4">
         <div className="flex items-center justify-between border-b border-border-subtle pb-3">
-          <h2 className="font-serif text-lg font-bold text-navy-primary">
+          <h2 className="font-sans text-lg font-bold text-navy-primary">
             Basic Information {existingProperty ? `(${existingProperty.property_code})` : ""}
           </h2>
           <label className="inline-flex items-center gap-2 text-xs font-semibold text-navy-primary cursor-pointer">
@@ -475,7 +475,7 @@ export function PropertyEditorForm({ existingProperty }: PropertyEditorFormProps
       {/* 3-Language Content Tabs */}
       <div className="bg-white rounded-lg border border-border-subtle p-6 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border-subtle pb-3">
-          <h2 className="font-serif text-lg font-bold text-navy-primary">
+          <h2 className="font-sans text-lg font-bold text-navy-primary">
             Multilingual Title, Description & SEO
           </h2>
           <div className="inline-flex rounded-md border border-border-subtle overflow-hidden text-xs font-semibold">
@@ -563,7 +563,7 @@ export function PropertyEditorForm({ existingProperty }: PropertyEditorFormProps
 
       {/* Location */}
       <div className="bg-white rounded-lg border border-border-subtle p-6 space-y-4">
-        <h2 className="font-serif text-lg font-bold text-navy-primary border-b border-border-subtle pb-2">
+        <h2 className="font-sans text-lg font-bold text-navy-primary border-b border-border-subtle pb-2">
           Location Details
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -657,7 +657,7 @@ export function PropertyEditorForm({ existingProperty }: PropertyEditorFormProps
       {/* Category-Conditional Specifications */}
       {!isLandCategory ? (
         <div className="bg-white rounded-lg border border-border-subtle p-6 space-y-4">
-          <h2 className="font-serif text-lg font-bold text-navy-primary border-b border-border-subtle pb-2">
+          <h2 className="font-sans text-lg font-bold text-navy-primary border-b border-border-subtle pb-2">
             Property Specifications
           </h2>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
@@ -802,7 +802,7 @@ export function PropertyEditorForm({ existingProperty }: PropertyEditorFormProps
         </div>
       ) : (
         <div className="bg-white rounded-lg border border-border-subtle p-6 space-y-4">
-          <h2 className="font-serif text-lg font-bold text-navy-primary border-b border-border-subtle pb-2">
+          <h2 className="font-sans text-lg font-bold text-navy-primary border-b border-border-subtle pb-2">
             Land & Plot Specifications
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -895,7 +895,7 @@ export function PropertyEditorForm({ existingProperty }: PropertyEditorFormProps
 
       {/* Amenities */}
       <div className="bg-white rounded-lg border border-border-subtle p-6 space-y-3">
-        <h2 className="font-serif text-lg font-bold text-navy-primary">Amenities</h2>
+        <h2 className="font-sans text-lg font-bold text-navy-primary">Amenities</h2>
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-2.5">
           {amenities.map((amenity) => (
             <label
@@ -916,7 +916,7 @@ export function PropertyEditorForm({ existingProperty }: PropertyEditorFormProps
       {/* Image Gallery Manager (Available after property is created) */}
       <div className="bg-white rounded-lg border border-border-subtle p-6 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <h2 className="font-serif text-lg font-bold text-navy-primary">
+          <h2 className="font-sans text-lg font-bold text-navy-primary">
             Image Gallery Manager
           </h2>
           {isEdit ? (

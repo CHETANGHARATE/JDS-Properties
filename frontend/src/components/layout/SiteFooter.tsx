@@ -54,7 +54,7 @@ export function SiteFooter({ locale, dict, settings }: SiteFooterProps) {
               />
             </Link>
             <div>
-              <h3 className="font-serif text-2xl font-bold text-white tracking-tight">
+              <h3 className="font-sans text-2xl font-bold text-white tracking-tight">
                 {companyName}
               </h3>
               <p className="text-xs text-luxury-gold font-medium mt-0.5">{tagline}</p>

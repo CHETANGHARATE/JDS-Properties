@@ -96,9 +96,9 @@ export function HeroBackgroundSlider() {
           );
         })}
 
-        {/* Navy Readability Scrim */}
-        <div className="absolute inset-0 z-[2] bg-navy-secondary/75" />
-        <div className="absolute inset-0 z-[2] bg-gradient-to-r from-navy-secondary/90 via-navy-secondary/60 to-navy-secondary/35" />
+        {/* Subtle Navy Gradient Overlay (~40-50% across center/right, ~65% behind left headline for crisp text readability) */}
+        <div className="absolute inset-0 z-[2] bg-gradient-to-r from-navy-secondary/65 via-navy-secondary/45 to-navy-primary/30" />
+        <div className="absolute inset-0 z-[2] bg-gradient-to-t from-navy-secondary/40 via-transparent to-navy-secondary/20" />
       </div>
 
       {/* Subtle Slider Controls & Pagination Indicators */}
