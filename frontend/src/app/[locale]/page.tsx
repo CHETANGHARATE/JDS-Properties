@@ -189,75 +189,7 @@ export default async function HomePage({
         </div>
       </section>
 
-      {/* C. Featured Properties */}
-      <section className="py-16 bg-surface-white">
-        <RevealOnScroll className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-            <div>
-              <div className="h-0.5 w-12 bg-luxury-gold mb-3" />
-              <h2 className="font-sans text-3xl font-bold text-navy-primary">
-                {dict.home.featuredTitle}
-              </h2>
-              <p className="text-sm text-ink-muted mt-1">{dict.home.featuredSubtitle}</p>
-            </div>
-            <Link
-              href={`/${locale}/buy-property`}
-              className="group inline-flex items-center gap-1.5 text-sm font-semibold text-navy-primary hover:text-luxury-gold-hover transition-colors"
-            >
-              <span>{dict.home.viewAll}</span>
-              <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-            </Link>
-          </div>
-
-          {featured.length > 0 ? (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {featured.map((property) => (
-                <PropertyCard key={property.id} property={property} locale={locale} dict={dict} />
-              ))}
-            </div>
-          ) : (
-            <div className="rounded-lg border border-border-subtle bg-surface-grey/60 p-8 text-center text-sm text-ink-muted">
-              {dict.property.noResults}
-            </div>
-          )}
-        </RevealOnScroll>
-      </section>
-
-      {/* D. Latest Properties */}
-      <section className="py-16 bg-surface-grey border-y border-border-subtle">
-        <RevealOnScroll className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-            <div>
-              <div className="h-0.5 w-12 bg-luxury-gold mb-3" />
-              <h2 className="font-sans text-3xl font-bold text-navy-primary">
-                {dict.home.latestTitle}
-              </h2>
-              <p className="text-sm text-ink-muted mt-1">{dict.home.latestSubtitle}</p>
-            </div>
-            <Link
-              href={`/${locale}/buy-property`}
-              className="group inline-flex items-center gap-1.5 text-sm font-semibold text-navy-primary hover:text-luxury-gold-hover transition-colors"
-            >
-              <span>{dict.home.viewAll}</span>
-              <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-            </Link>
-          </div>
-
-          {latest.length > 0 ? (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {latest.map((property) => (
-                <PropertyCard key={property.id} property={property} locale={locale} dict={dict} />
-              ))}
-            </div>
-          ) : (
-            <div className="rounded-lg border border-border-subtle bg-white p-8 text-center text-sm text-ink-muted">
-              {dict.property.noResults}
-            </div>
-          )}
-        </RevealOnScroll>
-      </section>
-
-      {/* E. Property Categories with High-Res Photography & Real Counts */}
+      {/* C. Property Categories with High-Res Photography & Real Counts */}
       <section className="py-16 bg-surface-white">
         <RevealOnScroll className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="text-center max-w-2xl mx-auto">
@@ -309,6 +241,74 @@ export default async function HomePage({
               </Link>
             ))}
           </div>
+        </RevealOnScroll>
+      </section>
+
+      {/* D. Featured Properties */}
+      <section className="py-16 bg-surface-grey border-y border-border-subtle">
+        <RevealOnScroll className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <div className="h-0.5 w-12 bg-luxury-gold mb-3" />
+              <h2 className="font-sans text-3xl font-bold text-navy-primary">
+                {dict.home.featuredTitle}
+              </h2>
+              <p className="text-sm text-ink-muted mt-1">{dict.home.featuredSubtitle}</p>
+            </div>
+            <Link
+              href={`/${locale}/buy-property`}
+              className="group inline-flex items-center gap-1.5 text-sm font-semibold text-navy-primary hover:text-luxury-gold-hover transition-colors"
+            >
+              <span>{dict.home.viewAll}</span>
+              <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+            </Link>
+          </div>
+
+          {featured.length > 0 ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {featured.map((property) => (
+                <PropertyCard key={property.id} property={property} locale={locale} dict={dict} />
+              ))}
+            </div>
+          ) : (
+            <div className="rounded-lg border border-border-subtle bg-white p-8 text-center text-sm text-ink-muted">
+              {dict.property.noResults}
+            </div>
+          )}
+        </RevealOnScroll>
+      </section>
+
+      {/* E. Latest Properties */}
+      <section className="py-16 bg-surface-white">
+        <RevealOnScroll className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <div className="h-0.5 w-12 bg-luxury-gold mb-3" />
+              <h2 className="font-sans text-3xl font-bold text-navy-primary">
+                {dict.home.latestTitle}
+              </h2>
+              <p className="text-sm text-ink-muted mt-1">{dict.home.latestSubtitle}</p>
+            </div>
+            <Link
+              href={`/${locale}/buy-property`}
+              className="group inline-flex items-center gap-1.5 text-sm font-semibold text-navy-primary hover:text-luxury-gold-hover transition-colors"
+            >
+              <span>{dict.home.viewAll}</span>
+              <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+            </Link>
+          </div>
+
+          {latest.length > 0 ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {latest.map((property) => (
+                <PropertyCard key={property.id} property={property} locale={locale} dict={dict} />
+              ))}
+            </div>
+          ) : (
+            <div className="rounded-lg border border-border-subtle bg-surface-grey/60 p-8 text-center text-sm text-ink-muted">
+              {dict.property.noResults}
+            </div>
+          )}
         </RevealOnScroll>
       </section>
 

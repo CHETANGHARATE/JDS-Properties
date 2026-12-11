@@ -107,17 +107,17 @@ export function SiteHeader({ locale, dict, settings }: SiteHeaderProps) {
           </div>
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-6" aria-label="Main Navigation">
+        <nav className="hidden lg:flex items-center lg:gap-6 xl:gap-7" aria-label="Main Navigation">
           {navItems.map((item) => {
             const active = isActive(item.href, item.exact);
             return (
               <Link
                 key={item.href}
                 href={item.href}
-                className={`text-sm font-medium transition-colors relative py-1.5 ${
+                className={`text-[15px] xl:text-base whitespace-nowrap transition-colors relative py-1.5 ${
                   active
                     ? "text-navy-primary font-semibold after:content-[''] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-luxury-gold after:scale-x-100 after:transition-transform after:duration-300"
-                    : "text-navy-primary/85 hover:text-luxury-gold after:content-[''] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-luxury-gold after:scale-x-0 hover:after:scale-x-100 after:origin-left after:transition-transform after:duration-300"
+                    : "text-navy-primary/90 font-medium hover:text-luxury-gold after:content-[''] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-luxury-gold after:scale-x-0 hover:after:scale-x-100 after:origin-left after:transition-transform after:duration-300"
                 }`}
               >
                 {item.label}
@@ -129,7 +129,7 @@ export function SiteHeader({ locale, dict, settings }: SiteHeaderProps) {
         <div className="flex items-center gap-3">
           <Link
             href={`/${locale}/contact-us#enquiry-form`}
-            className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-md bg-navy-primary text-white text-sm font-semibold hover:bg-navy-hover hover:-translate-y-0.5 border border-navy-primary hover:border-luxury-gold transition-all duration-300 shadow-xs hover:shadow-md"
+            className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-md bg-navy-primary text-white text-[15px] font-semibold hover:bg-navy-hover hover:-translate-y-0.5 border border-navy-primary hover:border-luxury-gold transition-all duration-300 shadow-xs hover:shadow-md whitespace-nowrap"
           >
             {dict.nav.enquireNow}
           </Link>
@@ -155,7 +155,7 @@ export function SiteHeader({ locale, dict, settings }: SiteHeaderProps) {
         }`}
         aria-hidden={!mobileOpen}
       >
-        <div className="px-4 py-4 space-y-1">
+        <div className="px-4 py-4 space-y-1.5">
           {navItems.map((item) => {
             const active = isActive(item.href, item.exact);
             return (
@@ -163,7 +163,7 @@ export function SiteHeader({ locale, dict, settings }: SiteHeaderProps) {
                 key={item.href}
                 href={item.href}
                 onClick={() => setMobileOpen(false)}
-                className={`block px-3 py-2.5 rounded-md text-sm font-medium transition-colors ${
+                className={`block px-3.5 py-2.5 rounded-md text-[15px] font-medium transition-colors ${
                   active
                     ? "bg-navy-primary text-luxury-gold font-semibold border-l-2 border-luxury-gold"
                     : "text-navy-primary hover:bg-surface-grey hover:text-luxury-gold"

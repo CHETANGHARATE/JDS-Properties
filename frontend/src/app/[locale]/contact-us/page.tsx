@@ -5,7 +5,6 @@ import { getPublicSettings, getWebsitePage } from "@/lib/server-api";
 import { buildBreadcrumbJsonLd, buildLocalizedMetadata, getSiteUrl } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { ContactForm } from "@/components/enquiry/ContactForm";
 import { EnquiryForm } from "@/components/enquiry/EnquiryForm";
 import type { Locale } from "@/types";
 
@@ -162,12 +161,25 @@ export default async function ContactUsPage({
               </div>
             </div>
 
-            {/* Direct Contact Message Card */}
+            {/* Find Us on Map */}
             <div className="bg-white rounded-lg border border-border-subtle p-6 space-y-4">
-              <h3 className="font-sans text-xl font-bold text-navy-primary">
-                {dict.nav.contact}
-              </h3>
-              <ContactForm locale={locale} dict={dict} />
+              <div>
+                <div className="h-0.5 w-10 bg-luxury-gold mb-2" />
+                <h2 className="font-sans text-xl font-bold text-navy-primary">
+                  Find Us on Map
+                </h2>
+                <p className="text-xs text-ink-muted mt-0.5">Nashik, Maharashtra, India</p>
+              </div>
+              <div className="rounded-lg overflow-hidden border border-border-subtle bg-surface-grey">
+                <iframe
+                  title="JDS Properties Location Map — Nashik, Maharashtra, India"
+                  src="https://maps.google.com/maps?q=Nashik,%20Maharashtra,%20India&t=&z=12&ie=UTF8&iwloc=&output=embed"
+                  className="w-full h-[300px] lg:h-[400px] border-0 block"
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  allowFullScreen
+                />
+              </div>
             </div>
           </div>
 
